@@ -2135,3 +2135,62 @@ a.info-value:hover {
   .faq details:hover,
   .tl-list button:hover { transform: none !important; }
 }
+/* ── Approccio: ciclo in 4 tappe ── */
+.cycle {
+  display: grid; grid-template-columns: 1fr 300px 1fr; grid-template-rows: auto auto;
+  gap: 1.4rem 3rem; align-items: center;
+}
+.cy-card {
+  --c: #1F5FD6;
+  width: 100%; max-width: 440px; background: #fff; border-radius: var(--r-lg);
+  padding: 1.15rem 1.4rem 1.25rem; box-shadow: var(--shadow-1);
+  transition: transform var(--t-3d), box-shadow var(--t-3d);
+}
+.cy-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-2); }
+.cy-1 { --c: #1F5FD6; grid-column: 1; grid-row: 1; justify-self: end;   text-align: right; border-right: 6px solid var(--c); }
+.cy-2 { --c: #C81F68; grid-column: 3; grid-row: 1; justify-self: start; border-left: 6px solid var(--c); }
+.cy-3 { --c: #0B8577; grid-column: 3; grid-row: 2; justify-self: start; border-left: 6px solid var(--c); }
+.cy-4 { --c: #5B3FD9; grid-column: 1; grid-row: 2; justify-self: end;   text-align: right; border-right: 6px solid var(--c); }
+.cy-card h3 { display: flex; align-items: center; gap: .7rem; font-size: 1.25rem; margin-bottom: .4rem; color: var(--ink); }
+.cy-1 h3, .cy-4 h3 { flex-direction: row-reverse; }
+.cy-num {
+  display: grid; place-items: center; flex: none; width: 32px; height: 32px; border-radius: 50%;
+  background: var(--c); color: #fff; font-family: var(--font-serif); font-size: 1rem; line-height: 1;
+}
+.cy-card p { font-size: .97rem; line-height: 1.55; color: var(--ink-2); margin: 0; }
+
+.cy-ring { grid-column: 2; grid-row: 1 / 3; position: relative; width: 300px; height: 300px; display: grid; place-items: center; }
+.cy-ring::before {
+  content: ''; position: absolute; inset: 0; border-radius: 50%;
+  background: conic-gradient(#1F5FD6 0 90deg, #C81F68 90deg 180deg, #0B8577 180deg 270deg, #5B3FD9 270deg 360deg);
+  -webkit-mask: radial-gradient(circle closest-side, transparent calc(100% - 10px), #000 calc(100% - 9px));
+          mask: radial-gradient(circle closest-side, transparent calc(100% - 10px), #000 calc(100% - 9px));
+}
+.cy-orbit { position: absolute; inset: 0; animation: cySpin 12s linear infinite; }
+.cy-orbit::after {
+  content: ''; position: absolute; top: -3px; left: 50%; width: 16px; height: 16px; margin-left: -8px;
+  border-radius: 50%; background: var(--primary); border: 3px solid #fff; box-shadow: 0 2px 6px rgba(0,0,0,.25);
+}
+@keyframes cySpin { to { transform: rotate(360deg); } }
+.cy-icon { color: var(--ink); opacity: .4; }
+.cy-node {
+  position: absolute; z-index: 2; width: 50px; height: 50px; margin: -25px 0 0 -25px; border-radius: 50%;
+  display: grid; place-items: center; color: #fff; font-family: var(--font-serif); font-size: 1.2rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,.2); transition: transform var(--t-3d);
+}
+.cy-node:hover { transform: scale(1.15); }
+.cy-node.n1 { top: 0;    left: 50%;  background: #1F5FD6; }
+.cy-node.n2 { top: 50%;  left: 100%; background: #C81F68; }
+.cy-node.n3 { top: 100%; left: 50%;  background: #0B8577; }
+.cy-node.n4 { top: 50%;  left: 0;    background: #5B3FD9; }
+
+@media (prefers-reduced-motion: reduce) { .cy-orbit { display: none; } }
+
+@media (max-width: 899px) {
+  .cycle { grid-template-columns: 1fr; gap: 1rem; }
+  .cy-ring { grid-column: 1; grid-row: auto; width: 220px; height: 220px; margin: 0 auto 1.4rem; }
+  .cy-node { width: 42px; height: 42px; margin: -21px 0 0 -21px; font-size: 1.05rem; }
+  .cy-icon { width: 34px; height: 34px; }
+  .cy-card { grid-column: 1; grid-row: auto; justify-self: stretch; max-width: none; text-align: left; border-right: 0; border-left: 6px solid var(--c); }
+  .cy-1 h3, .cy-4 h3 { flex-direction: row; }
+}
