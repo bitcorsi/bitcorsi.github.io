@@ -507,3 +507,33 @@
     });
   }
 })();
+// ─── NEVE: solo dal 1 dicembre al 6 gennaio (con ?neve nell'indirizzo la vedi sempre) ───
+(function () {
+  const now = new Date();
+  const season = now.getMonth() === 11 || (now.getMonth() === 0 && now.getDate() <= 6);
+  if (!season && !/[?&]neve\b/.test(location.search)) return;
+  if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+  const box = document.createElement('div');
+  box.id = 'snow';
+  box.setAttribute('aria-hidden', 'true');
+
+  const count = window.innerWidth < 768 ? 22 : 45;   // meno fiocchi su telefono
+  for (let i = 0; i < count; i++) {
+    const f = document.createElement('i');
+    const star = Math.random() < 0.4;
+    const size = star ? 10 + Math.random() * 10 : 3 + Math.random() * 4;
+    const dur = 16 - size * 0.4 + Math.random() * 5;  // i fiocchi grandi cadono più veloci
+    f.className = 'snow-f ' + (star ? 'snow-star' : 'snow-dot');
+    f.style.cssText =
+      'left:' + (Math.random() * 100) + 'vw;' +
+      'width:' + size + 'px;height:' + size + 'px;' +
+      'opacity:' + (0.55 + Math.random() * 0.4) + ';' +
+      'animation-duration:' + dur + 's;' +
+      'animation-delay:-' + (Math.random() * dur) + 's;' +
+      '--dx:' + ((Math.random() - 0.5) * 160) + 'px;' +
+      '--rot:' + (star ? (Math.random() < 0.5 ? -1 : 1) * (180 + Math.random() * 180) : 0) + 'deg';
+    box.appendChild(f);
+  }
+  document.body.appendChild(box);
+})();
