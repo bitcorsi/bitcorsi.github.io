@@ -2206,3 +2206,82 @@ a.info-value:hover {
   to   { transform: translate3d(var(--dx), 108vh, 0) rotate(var(--rot)); }
 }
 @media (prefers-reduced-motion: reduce) { #snow { display: none; } }
+/* ── Scuole: mappa di Brescia ── */
+.sm { display: grid; grid-template-columns: minmax(0, 520px) 1fr; gap: 3.5rem; align-items: center; margin-bottom: 3rem; }
+.sm-map {
+  position: relative; width: 100%; border-radius: 32px; overflow: hidden; background: #C9E3F0;
+  box-shadow: 0 6px 0 rgba(18,33,59,.14), 0 20px 40px -18px rgba(18,33,59,.3);
+}
+.sm-map svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.sm-neigh path { fill: #E3F0F8; stroke: #fff; stroke-width: 2.5; stroke-linejoin: round; }
+.sm-city { fill: #fff; stroke: #5B6F8F; stroke-width: 2.5; stroke-linejoin: round; filter: drop-shadow(0 6px 10px rgba(18,33,59,.18)); }
+.sm-center { fill: #E2E8F0; stroke: #94A3B8; stroke-width: 3; }
+
+.sm-pin { --c: #1F5FD6; position: absolute; width: 0; height: 0; z-index: 2; }
+.sm-blue { --c: #1F5FD6; } .sm-pink { --c: #C81F68; } .sm-teal { --c: #0B8577; }
+.sm-purple { --c: #5B3FD9; } .sm-sun { --c: #FFC21A; }
+.sm-pin i {
+  position: absolute; left: -10px; top: -10px; width: 20px; height: 20px; border-radius: 50%;
+  background: var(--c); border: 3px solid #fff; box-shadow: 0 3px 8px rgba(0,0,0,.25);
+  display: grid; place-items: center; font: 900 .72rem var(--font-sans); font-style: normal; color: var(--ink);
+  animation: smPulse 2.4s infinite;
+}
+.sm-pin b {
+  position: absolute; top: -13px; left: 17px; white-space: nowrap; background: #fff; color: var(--ink);
+  font: 800 .78rem/1 var(--font-sans); padding: .42rem .65rem; border-radius: 9px; border: 1px solid #E2E8F0;
+  box-shadow: 0 3px 8px rgba(18,33,59,.12); transition: background var(--t), color var(--t), transform var(--t-3d);
+}
+.sm-l b { left: auto; right: 17px; }
+.sm-sun i { width: 24px; height: 24px; left: -12px; top: -12px; animation: none; }
+.sm-sun b { border: 2px dashed var(--sun); background: #FFFBEB; color: #8A5A00; }
+@keyframes smPulse { 0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--c) 45%, transparent), 0 3px 8px rgba(0,0,0,.25); }
+  70% { box-shadow: 0 0 0 11px transparent, 0 3px 8px rgba(0,0,0,.25); } 100% { box-shadow: 0 0 0 0 transparent, 0 3px 8px rgba(0,0,0,.25); } }
+
+/* elenco */
+.sm-list { display: grid; gap: .8rem; list-style: none; padding: 0; }
+.sm-row {
+  --c: #1F5FD6; display: flex; align-items: center; gap: 1rem; background: #fff; border: 2px solid transparent;
+  border-radius: 20px; padding: 1rem 1.3rem; box-shadow: 0 4px 0 rgba(18,33,59,.12);
+  transition: transform var(--t-3d), border-color var(--t);
+}
+.sm-row.sm-pink { --c: #C81F68; } .sm-row.sm-teal { --c: #0B8577; } .sm-row.sm-purple { --c: #5B3FD9; } .sm-row.sm-sun { --c: #FFC21A; }
+.sm-dot { width: 16px; height: 16px; border-radius: 50%; background: var(--c); flex: none; box-shadow: 0 0 0 4px color-mix(in srgb, var(--c) 22%, transparent); }
+.sm-row .scuola-name { flex: 1; min-width: 0; font-size: 1.15rem; font-weight: 900; }
+.sm-row .scuola-status { flex: none; }
+.sm-row.sm-sun { background: #FFFBEB; border: 2px dashed var(--sun); }
+
+/* evidenzia pin e riga insieme */
+.sm:has(.sm-row[data-s="torricella"]:hover) .sm-pin[data-s="torricella"] i { transform: scale(1.35); }
+.sm:has(.sm-row[data-s="torricella"]:hover) .sm-pin[data-s="torricella"] b { background: var(--ink); color: #fff; }
+.sm:has(.sm-pin[data-s="torricella"]:hover) .sm-row[data-s="torricella"] { transform: translateX(6px); border-color: var(--c); }
+.sm:has(.sm-row[data-s="casazza"]:hover) .sm-pin[data-s="casazza"] i { transform: scale(1.35); }
+.sm:has(.sm-row[data-s="casazza"]:hover) .sm-pin[data-s="casazza"] b { background: var(--ink); color: #fff; }
+.sm:has(.sm-pin[data-s="casazza"]:hover) .sm-row[data-s="casazza"] { transform: translateX(6px); border-color: var(--c); }
+.sm:has(.sm-row[data-s="melzi"]:hover) .sm-pin[data-s="melzi"] i { transform: scale(1.35); }
+.sm:has(.sm-row[data-s="melzi"]:hover) .sm-pin[data-s="melzi"] b { background: var(--ink); color: #fff; }
+.sm:has(.sm-pin[data-s="melzi"]:hover) .sm-row[data-s="melzi"] { transform: translateX(6px); border-color: var(--c); }
+.sm:has(.sm-row[data-s="titospri"]:hover) .sm-pin[data-s="titospri"] i { transform: scale(1.35); }
+.sm:has(.sm-row[data-s="titospri"]:hover) .sm-pin[data-s="titospri"] b { background: var(--ink); color: #fff; }
+.sm:has(.sm-pin[data-s="titospri"]:hover) .sm-row[data-s="titospri"] { transform: translateX(6px); border-color: var(--c); }
+.sm:has(.sm-row[data-s="quasimodo"]:hover) .sm-pin[data-s="quasimodo"] i { transform: scale(1.35); }
+.sm:has(.sm-row[data-s="quasimodo"]:hover) .sm-pin[data-s="quasimodo"] b { background: var(--ink); color: #fff; }
+.sm:has(.sm-pin[data-s="quasimodo"]:hover) .sm-row[data-s="quasimodo"] { transform: translateX(6px); border-color: var(--c); }
+.sm:has(.sm-row[data-s="latua"]:hover) .sm-pin[data-s="latua"] i { transform: scale(1.35); }
+.sm:has(.sm-row[data-s="latua"]:hover) .sm-pin[data-s="latua"] b { background: var(--ink); color: #fff; }
+.sm:has(.sm-pin[data-s="latua"]:hover) .sm-row[data-s="latua"] { transform: translateX(6px); border-color: var(--c); }
+.sm-row:hover { transform: translateX(6px); border-color: var(--c); }
+.sm-pin:hover b { background: var(--ink); color: #fff; transform: scale(1.06); }
+
+@media (prefers-reduced-motion: reduce) { .sm-pin i { animation: none; } }
+@media (max-width: 899px) {
+  .sm { grid-template-columns: 1fr; gap: 1.6rem; }
+  .sm-map { order: -1; max-width: 520px; margin: 0 auto; border-radius: 26px; }
+  .sm-list { grid-template-columns: 1fr 1fr; gap: .6rem; }
+  .sm-row { padding: .75rem .8rem; gap: .5rem; }
+  .sm-row .scuola-name { font-size: .98rem; white-space: nowrap; }
+  .sm-dot { width: 12px; height: 12px; box-shadow: 0 0 0 3px color-mix(in srgb, var(--c) 22%, transparent); }
+  .sm-row.sm-sun { grid-column: 1 / -1; }
+  .sm-row .scuola-status { font-size: .68rem; padding: 2px 8px; }
+  .sm-pin b { font-size: .68rem; padding: .32rem .5rem; top: -11px; left: 15px; }
+  .sm-l b { left: auto; right: 15px; }
+}
