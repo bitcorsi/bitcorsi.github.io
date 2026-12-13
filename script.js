@@ -537,3 +537,21 @@
   }
   document.body.appendChild(box);
 })();
+// ─── Header: evidenzia la voce del menu della sezione che stai guardando ───
+(function () {
+  const links = [...document.querySelectorAll('.nav-desktop a[href^="#"]')];
+  const byId = new Map(links.map((a) => [a.getAttribute('href').slice(1), a]));
+  const sections = [...byId.keys()].map((id) => document.getElementById(id)).filter(Boolean);
+  if (!sections.length || !('IntersectionObserver' in window)) return;
+
+  const set = (active) => links.forEach((a) => {
+    const on = a === active;
+    a.classList.toggle('active', on);
+    on ? a.setAttribute('aria-current', 'location') : a.removeAttribute('aria-current');
+  });
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => { if (e.isIntersecting) set(byId.get(e.target.id)); });
+  }, { rootMargin: '-45% 0px -50% 0px' });
+  sections.forEach((s) => io.observe(s));
+  window.addEventListener('scroll', () => { if (window.scrollY < 300) set(null); }, { passive: true });
+})();
