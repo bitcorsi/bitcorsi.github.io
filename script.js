@@ -1,16 +1,34 @@
 /* ==========================================================================
    BITCODE — script.js
-   Vanilla JS · nessuna dipendenza · un solo IIFE, un solo listener per evento
+   Vanilla JS · zero dipendenze · un solo IIFE · scroll/resize centralizzati
+   --------------------------------------------------------------------------
+   Architettura:
+   00 Config & utility (bus scroll/resize con requestAnimationFrame)
+   01 Menu mobile · 02 Header · 03 Scrollspy · 04 Parallax · 05 Reveal
+   06 FAQ · 07 Tab strumenti · 08 Modale iscrizione · 09 Invio form
+   10 Sede/corso · 11 Neve stagionale
+   --------------------------------------------------------------------------
+   Hook CSS: .scrolled · .active · aria-current · .reveal/.visible
+             --parallax · #snow / .snow-f
+   Regole di business:
+   - Cellatica → solo SPIKE_COURSE
+   - ROBOGREST riconosciuto via includes(ROBOGREST_TOKEN): il value può
+     cambiare anno (2026/2027) senza rompere la logica
+   - L'header non viene mai nascosto allo scroll (solo classe .scrolled)
    ========================================================================== */
 
 (function () {
   'use strict';
 
+  /* 00 · CONFIG & UTILITY --------------------------------------------------- */
+
   const WEB3FORMS_ENDPOINT = 'https://api.web3forms.com/submit';
   const SUBMIT_TIMEOUT_MS = 15000;
   const SPIKE_COURSE = 'Spike Prime Lab';
+  const ROBOGREST_TOKEN = 'ROBOGREST';
   const FOCUSABLE = 'a[href], button, input, select, textarea, [tabindex]';
 
+  /* Stato modale (condiviso tra open/close/trap) */
   let lastFocusedElement = null;
   let focusTimer = null;
 
@@ -18,7 +36,37 @@
   const $$ = (selector, scope = document) => [...scope.querySelectorAll(selector)];
   const isVisible = (el) => Boolean(el) && getComputedStyle(el).display !== 'none';
 
-  document.addEventListener('DOMContentLoaded', init);
+  /* Bus scroll/resize: un solo listener per evento, callback in batch rAF */
+  const scrollCallbacks = new Set();
+  const resizeCallbacks = new Set();
+  let ticking = false;
+
+  function tick() {
+    ticking = false;
+    scrollCallbacks.forEach((cb) => cb());
+  }
+
+  function requestTick() {
+    if (ticking) return;
+    ticking = true;
+    requestAnimationFrame(tick);
+  }
+
+  const onScroll = (cb) => scrollCallbacks.add(cb);
+  const onResize = (cb) => resizeCallbacks.add(cb);
+
+  window.addEventListener('scroll', requestTick, { passive: true });
+  window.addEventListener('resize', () => {
+    resizeCallbacks.forEach((cb) => cb());
+    requestTick();
+  }, { passive: true });
+
+  /* Boot: con defer il DOM è già pronto, ma copriamo anche il caso async */
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
 
   function init() {
     initMobileMenu();
@@ -30,6 +78,7 @@
     initToolSelector();
     initEnrollmentModal();
     initSedeLogic();
+    initSnow();
   }
 
   /* 01 · MENU MOBILE ------------------------------------------------------- */
@@ -65,24 +114,17 @@
     if (!header) return;
 
     let headerHeight = header.offsetHeight;
-    let ticking = false;
 
     const update = () => {
       header.classList.toggle('scrolled', window.scrollY > headerHeight);
-      ticking = false;
     };
 
-    window.addEventListener('resize', () => { headerHeight = header.offsetHeight; }, { passive: true });
-    window.addEventListener('scroll', () => {
-      if (ticking) return;
-      ticking = true;
-      requestAnimationFrame(update);
-    }, { passive: true });
-
+    onResize(() => { headerHeight = header.offsetHeight; });
+    onScroll(update);
     update();
   }
 
-  /* 03 · SCROLLSPY --------------------------------------------------------- */
+  /* 03 · SCROLLSPY (unificato: .active + aria-current, desktop e mobile) ----- */
 
   function initScrollSpy() {
     const links = $$('.nav-desktop a[href^="#"], .nav-mobile a[href^="#"]')
@@ -103,6 +145,7 @@
     const setCurrent = (id) => {
       links.forEach((link) => {
         const active = Boolean(id) && link.getAttribute('href') === `#${id}`;
+        link.classList.toggle('active', active);
         if (active) link.setAttribute('aria-current', 'location');
         else link.removeAttribute('aria-current');
       });
@@ -115,12 +158,10 @@
     }, { rootMargin: '-45% 0px -50% 0px', threshold: 0 });
 
     sections.forEach((section) => observer.observe(section));
-    window.addEventListener('scroll', () => {
-      if (window.scrollY < 100) setCurrent(null);
-    }, { passive: true });
+    onScroll(() => { if (window.scrollY < 100) setCurrent(null); });
   }
 
-  /* 04 · PARALLAX HERO (disattivato con reduced motion) --------------------- */
+  /* 04 · PARALLAX HERO (disattivato con reduced motion o sotto i 961px) ----- */
 
   function initParallax() {
     const visual = $('.hero-visual');
@@ -128,32 +169,25 @@
 
     const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
     const wide = window.matchMedia('(min-width: 961px)');
-    let ticking = false;
 
     const update = () => {
       const enabled = !reduceMotion.matches && wide.matches;
       const offset = enabled ? Math.min(window.scrollY * 0.08, 48) : 0;
       visual.style.setProperty('--parallax', `${offset}px`);
-      ticking = false;
     };
 
-    const request = () => {
-      if (ticking) return;
-      ticking = true;
-      requestAnimationFrame(update);
-    };
-
-    window.addEventListener('scroll', request, { passive: true });
-    window.addEventListener('resize', request, { passive: true });
-    reduceMotion.addEventListener('change', request);
-    wide.addEventListener('change', request);
+    onScroll(update);
+    reduceMotion.addEventListener('change', requestTick);
+    wide.addEventListener('change', requestTick);
     update();
   }
 
   /* 05 · REVEAL ------------------------------------------------------------ */
+  /* Selettori allineati ai componenti attuali: .cy-card (metodo),
+     .sm-row (scuole) al posto dei rimossi .step / .scuola */
 
   function initRevealAnimations() {
-    const elements = $$('.section-intro, .step, .pcard, .scuola, .review, .faq details');
+    const elements = $$('.section-intro, .cy-card, .pcard, .sm-row, .review, .faq details');
     if (!elements.length) return;
 
     if (!('IntersectionObserver' in window)) {
@@ -188,7 +222,7 @@
     });
   }
 
-  /* 07 · TAB STRUMENTI ------------------------------------------------------ */
+  /* 07 · TAB STRUMENTI (frecce / Home / End come da ARIA authoring practices) */
 
   function initToolSelector() {
     const tabs = $$('.tl-list [role="tab"]');
@@ -258,7 +292,7 @@
       courseSelect.addEventListener('change', () => {
         if (courseCopy) courseCopy.value = courseSelect.value;
         if (weekSection) {
-          weekSection.style.display = courseSelect.value.includes('ROBOGREST') ? 'block' : 'none';
+          weekSection.style.display = courseSelect.value.includes(ROBOGREST_TOKEN) ? 'block' : 'none';
         }
       });
     }
@@ -312,13 +346,14 @@
     }
 
     if (weekSection) {
-      weekSection.style.display = (preselectedCourse || '').includes('ROBOGREST') ? 'block' : 'none';
+      weekSection.style.display = (preselectedCourse || '').includes(ROBOGREST_TOKEN) ? 'block' : 'none';
     }
 
     modal.style.display = 'flex';
     modal.setAttribute('aria-hidden', 'false');
     document.body.style.overflow = 'hidden';
 
+    /* Focus dopo l'animazione: su mobile la X (niente tastiera), su desktop il primo campo */
     window.clearTimeout(focusTimer);
     focusTimer = window.setTimeout(() => {
       const isMobile = window.matchMedia('(max-width: 768px)').matches;
@@ -374,7 +409,7 @@
     }
   }
 
-  /* 09 · INVIO FORM --------------------------------------------------------- */
+  /* 09 · INVIO FORM (Web3Forms, JSON, timeout 15s) --------------------------- */
 
   async function handleEnrollmentSubmit(event) {
     event.preventDefault();
@@ -386,6 +421,7 @@
     const successClose = $('#enrollmentSuccessClose');
     const modal = $('#enrollmentModal');
 
+    /* Validazione lato client (integrativa rispetto ai required nativi) */
     const studentName = $('#studentName').value.trim();
     const studentAge = $('#studentAge').value;
     const parentEmail = $('#parentEmail').value.trim();
@@ -397,7 +433,7 @@
     if (!privacy || !privacy.checked) return showFormError("Accetta l'informativa privacy per procedere");
 
     const courseValue = $('#corsoSceltoInput') ? $('#corsoSceltoInput').value : '';
-    if (courseValue.includes('ROBOGREST')) {
+    if (courseValue.includes(ROBOGREST_TOKEN)) {
       const weeks = $$('input[name="Settimane_Robogrest[]"]:checked');
       if (!weeks.length) return showFormError('Seleziona almeno una settimana per ROBOGREST');
     }
@@ -405,6 +441,7 @@
     const emailCopy = $('#parentEmailCopy');
     if (emailCopy) emailCopy.value = parentEmail;
 
+    /* FormData → payload JSON; le chiavi ripetute (settimane) diventano array */
     const formData = new FormData(form);
     const payload = {};
     for (const [key, value] of formData.entries()) {
@@ -466,6 +503,9 @@
   }
 
   /* 10 · SEDE / CORSO ------------------------------------------------------- */
+  /* Cellatica → solo Spike Prime Lab. Il click delegato su document scatta
+     dopo l'apertura della modale (bubbling): pre-seleziona Brescia per i
+     corsi non disponibili a Cellatica, poi riallinea opzioni e hint. */
 
   function initSedeLogic() {
     const applySede = () => {
@@ -506,52 +546,38 @@
       applySede();
     });
   }
-})();
-// ─── NEVE: solo dal 1 dicembre al 6 gennaio (con ?neve nell'indirizzo la vedi sempre) ───
-(function () {
-  const now = new Date();
-  const season = now.getMonth() === 11 || (now.getMonth() === 0 && now.getDate() <= 6);
-  if (!season && !/[?&]neve\b/.test(location.search)) return;
-  if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
-  const box = document.createElement('div');
-  box.id = 'snow';
-  box.setAttribute('aria-hidden', 'true');
+  /* 11 · NEVE STAGIONALE ---------------------------------------------------- */
+  /* Attiva dal 1 dicembre al 6 gennaio; con ?neve nell'URL è sempre visibile.
+     Rispetta prefers-reduced-motion (check all'avvio). */
 
-  const count = window.innerWidth < 768 ? 22 : 45;   // meno fiocchi su telefono
-  for (let i = 0; i < count; i++) {
-    const f = document.createElement('i');
-    const star = Math.random() < 0.4;
-    const size = star ? 10 + Math.random() * 10 : 3 + Math.random() * 4;
-    const dur = 16 - size * 0.4 + Math.random() * 5;  // i fiocchi grandi cadono più veloci
-    f.className = 'snow-f ' + (star ? 'snow-star' : 'snow-dot');
-    f.style.cssText =
-      'left:' + (Math.random() * 100) + 'vw;' +
-      'width:' + size + 'px;height:' + size + 'px;' +
-      'opacity:' + (0.55 + Math.random() * 0.4) + ';' +
-      'animation-duration:' + dur + 's;' +
-      'animation-delay:-' + (Math.random() * dur) + 's;' +
-      '--dx:' + ((Math.random() - 0.5) * 160) + 'px;' +
-      '--rot:' + (star ? (Math.random() < 0.5 ? -1 : 1) * (180 + Math.random() * 180) : 0) + 'deg';
-    box.appendChild(f);
+  function initSnow() {
+    const now = new Date();
+    const season = now.getMonth() === 11 || (now.getMonth() === 0 && now.getDate() <= 6);
+    if (!season && !/[?&]neve\b/.test(location.search)) return;
+    if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+    const box = document.createElement('div');
+    box.id = 'snow';
+    box.setAttribute('aria-hidden', 'true');
+
+    const count = window.innerWidth < 768 ? 22 : 45; /* meno fiocchi su telefono */
+    for (let i = 0; i < count; i++) {
+      const f = document.createElement('i');
+      const star = Math.random() < 0.4;
+      const size = star ? 10 + Math.random() * 10 : 3 + Math.random() * 4;
+      const dur = 16 - size * 0.4 + Math.random() * 5; /* i fiocchi grandi cadono più veloci */
+      f.className = 'snow-f ' + (star ? 'snow-star' : 'snow-dot');
+      f.style.cssText =
+        'left:' + (Math.random() * 100) + 'vw;' +
+        'width:' + size + 'px;height:' + size + 'px;' +
+        'opacity:' + (0.55 + Math.random() * 0.4) + ';' +
+        'animation-duration:' + dur + 's;' +
+        'animation-delay:-' + (Math.random() * dur) + 's;' +
+        '--dx:' + ((Math.random() - 0.5) * 160) + 'px;' +
+        '--rot:' + (star ? (Math.random() < 0.5 ? -1 : 1) * (180 + Math.random() * 180) : 0) + 'deg';
+      box.appendChild(f);
+    }
+    document.body.appendChild(box);
   }
-  document.body.appendChild(box);
-})();
-// ─── Header: evidenzia la voce del menu della sezione che stai guardando ───
-(function () {
-  const links = [...document.querySelectorAll('.nav-desktop a[href^="#"]')];
-  const byId = new Map(links.map((a) => [a.getAttribute('href').slice(1), a]));
-  const sections = [...byId.keys()].map((id) => document.getElementById(id)).filter(Boolean);
-  if (!sections.length || !('IntersectionObserver' in window)) return;
-
-  const set = (active) => links.forEach((a) => {
-    const on = a === active;
-    a.classList.toggle('active', on);
-    on ? a.setAttribute('aria-current', 'location') : a.removeAttribute('aria-current');
-  });
-  const io = new IntersectionObserver((entries) => {
-    entries.forEach((e) => { if (e.isIntersecting) set(byId.get(e.target.id)); });
-  }, { rootMargin: '-45% 0px -50% 0px' });
-  sections.forEach((s) => io.observe(s));
-  window.addEventListener('scroll', () => { if (window.scrollY < 300) set(null); }, { passive: true });
 })();
