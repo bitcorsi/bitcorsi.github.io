@@ -1,12 +1,20 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
+  <!-- ==================== META ESSENZIALI ==================== -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="canonical" href="https://www.bitcode.it/">
   <title>bitcode | Robotica educativa e coding per ragazzi a Brescia</title>
   <meta name="description" content="Laboratori di robotica e coding per ragazzi dagli 8 ai 16 anni a Brescia e Cellatica. Gruppi piccoli, kit inclusi, prima lezione gratuita.">
+  <link rel="canonical" href="https://www.bitcode.it/">
+  <meta name="theme-color" content="#ff7a00">
 
+  <!-- ==================== ICONE ==================== -->
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+  <!-- ==================== OPEN GRAPH ==================== -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.bitcode.it/">
   <meta property="og:title" content="bitcode | Robotica educativa a Brescia">
@@ -16,631 +24,865 @@
   <meta property="og:image:width" content="600">
   <meta property="og:image:height" content="600">
   <meta property="og:locale" content="it_IT">
+
+  <!-- ==================== TWITTER (eredita title/description da OG) ==================== -->
   <meta name="twitter:card" content="summary">
   <meta name="twitter:image" content="https://www.bitcode.it/logo-600x600.png">
 
-  <!-- ① Sede Brescia -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": ["EducationalOrganization", "LocalBusiness"],
-    "@id": "https://www.bitcode.it/#brescia",
-    "name": "bitcode - Sede Brescia",
-    "alternateName": "bitcode",
-    "url": "https://www.bitcode.it",
-    "logo": "https://www.bitcode.it/images/logo.webp",
-    "image": "https://www.bitcode.it/images/logo.webp",
-    "description": "Laboratori di coding, robotica educativa e intelligenza artificiale per ragazzi dagli 8 ai 16 anni a Brescia.",
-    "priceRange": "€90 - €150",
-    "telephone": "+393703069215",
-    "email": "info@bitcode.it",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Piazzetta SS. Francesco e Chiara, 1",
-      "addressLocality": "Brescia",
-      "addressRegion": "BS",
-      "postalCode": "25121",
-      "addressCountry": "IT"
-    },
-    "geo": { "@type": "GeoCoordinates", "latitude": 45.5416, "longitude": 10.2118 },
-    "sameAs": ["https://www.instagram.com/bitcode.it/", "https://wa.me/393703069215"],
-    "vatID": "IT04701410989",
-    "areaServed": { "@type": "City", "name": "Brescia" },
-    "openingHoursSpecification": [
-      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "10:00", "closes": "11:30" },
-      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "15:00", "closes": "16:30" }
-    ]
-  }
-  </script>
-
-  <!-- ② Sede Cellatica -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": ["EducationalOrganization", "LocalBusiness"],
-    "@id": "https://www.bitcode.it/#cellatica",
-    "name": "bitcode - Sede Cellatica",
-    "alternateName": "bitcode",
-    "url": "https://www.bitcode.it",
-    "logo": "https://www.bitcode.it/images/logo.webp",
-    "image": "https://www.bitcode.it/images/logo.webp",
-    "description": "Laboratori pomeridiani di coding e robotica educativa per ragazzi a Cellatica (Brescia). LEGO Spike Prime, micro:bit, Arduino.",
-    "priceRange": "€90 - €150",
-    "telephone": "+393703069215",
-    "email": "info@bitcode.it",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Via Industriale, Traversa Prima 15",
-      "addressLocality": "Cellatica",
-      "addressRegion": "BS",
-      "postalCode": "25060",
-      "addressCountry": "IT"
-    },
-    "sameAs": ["https://www.instagram.com/bitcode.it/", "https://wa.me/393703069215"],
-    "vatID": "IT04701410989",
-    "areaServed": { "@type": "City", "name": "Cellatica" },
-    "openingHoursSpecification": [
-      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Thursday", "Friday"], "opens": "16:15", "closes": "17:45" }
-    ]
-  }
-  </script>
-
-  <!-- ③ Catalogo corsi -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "EducationalOrganization",
-    "@id": "https://www.bitcode.it/#brescia",
-    "hasOfferCatalog": {
-      "@type": "OfferCatalog",
-      "name": "Corsi bitcode - Autunno 2026",
-      "itemListElement": [
-        { "@type": "Offer", "itemOffered": { "@type": "Course", "name": "Spike Prime Lab", "description": "Costruisci e programma robot con mattoncini LEGO Technic, motori e sensori.", "provider": { "@id": "https://www.bitcode.it/#brescia" }, "audience": { "@type": "PeopleAudience", "suggestedMinAge": 8, "suggestedMaxAge": 13 } }, "price": "140", "priceCurrency": "EUR", "availability": "https://schema.org/InStock" },
-        { "@type": "Offer", "itemOffered": { "@type": "Course", "name": "Arduino Base", "description": "Progetti elettronici interattivi: semafori intelligenti, stazioni meteo, robot su ruote.", "provider": { "@id": "https://www.bitcode.it/#brescia" }, "audience": { "@type": "PeopleAudience", "suggestedMinAge": 12, "suggestedMaxAge": 16 } }, "price": "150", "priceCurrency": "EUR", "availability": "https://schema.org/InStock" },
-        { "@type": "Offer", "itemOffered": { "@type": "Course", "name": "Micro:bit Lab", "description": "Programma il micro:bit per creare giochi, contapassi e termometri.", "provider": { "@id": "https://www.bitcode.it/#brescia" }, "audience": { "@type": "PeopleAudience", "suggestedMinAge": 8, "suggestedMaxAge": 13 } }, "price": "125", "priceCurrency": "EUR", "availability": "https://schema.org/OutOfStock" },
-        { "@type": "Offer", "itemOffered": { "@type": "Course", "name": "Open Roberta Lab", "description": "Programmazione virtuale di robot LEGO, micro:bit e NAO con piattaforma cloud.", "provider": { "@id": "https://www.bitcode.it/#brescia" }, "audience": { "@type": "PeopleAudience", "suggestedMinAge": 8, "suggestedMaxAge": 13 } }, "price": "90", "priceCurrency": "EUR", "availability": "https://schema.org/OutOfStock" },
-        { "@type": "Offer", "itemOffered": { "@type": "Course", "name": "ROBOGREST 2026", "description": "Campo estivo a giornata intera (9:00–17:00): progettazione, costruzione e programmazione di robot.", "provider": { "@id": "https://www.bitcode.it/#brescia" }, "audience": { "@type": "PeopleAudience", "suggestedMinAge": 7, "suggestedMaxAge": 13 } }, "price": "140", "priceCurrency": "EUR", "availability": "https://schema.org/OutOfStock" }
-      ]
-    }
-  }
-  </script>
-
-  <!-- ④ FAQ -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      { "@type": "Question", "name": "Da che età si può partecipare?", "acceptedAnswer": { "@type": "Answer", "text": "Dagli 8 ai 16 anni, con percorsi divisi per fascia d'età. Il campo estivo ROBOGREST è aperto dai 7 anni." } },
-      { "@type": "Question", "name": "Dove si svolgono i laboratori?", "acceptedAnswer": { "@type": "Answer", "text": "A Brescia, in Piazzetta SS. Francesco e Chiara 1 (Centro Aperto Sandro Marelli), e a Cellatica in Via Industriale Traversa Prima 15." } },
-      { "@type": "Question", "name": "I kit sono inclusi?", "acceptedAnswer": { "@type": "Answer", "text": "Sì, tutti i kit — LEGO Spike Prime, Arduino, micro:bit — sono forniti da noi. Serve solo portare un tablet o un computer." } },
-      { "@type": "Question", "name": "Quanti ragazzi ci sono per gruppo?", "acceptedAnswer": { "@type": "Answer", "text": "Massimo 8 ragazzi per gruppo. È il numero che ci permette di seguire ognuno senza che nessuno resti indietro o si annoi." } },
-      { "@type": "Question", "name": "Si può provare prima di iscriversi?", "acceptedAnswer": { "@type": "Answer", "text": "Sì. La prima lezione è di prova e gratuita. Se dopo non convince, non c'è nessun impegno." } }
-    ]
-  }
-  </script>
-
-  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <meta name="theme-color" content="#ff7a00">
-
+  <!-- ==================== PERFORMANCE: preload font ==================== -->
   <link rel="preload" href="fonts/Nunito-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/AlfaSlabOne-Regular.woff2" as="font" type="font/woff2" crossorigin>
+
+  <!-- ==================== STILI ==================== -->
   <link rel="stylesheet" href="style.css">
+
+  <!-- ==================== SCRIPT (defer: eseguito dopo il parsing del DOM) ==================== -->
+  <script src="script.js" defer></script>
+
+  <!-- ==================== DATI STRUTTURATI (Schema.org, unico @graph) ====================
+       Nodo 1: sede Brescia + catalogo corsi (allineato alle card visibili)
+       Nodo 2: sede Cellatica
+       Nodo 3: FAQ (allineate ai <details> della pagina)
+  -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": ["EducationalOrganization", "LocalBusiness"],
+        "@id": "https://www.bitcode.it/#brescia",
+        "name": "bitcode - Sede Brescia",
+        "alternateName": "bitcode",
+        "url": "https://www.bitcode.it",
+        "logo": "https://www.bitcode.it/images/logo.webp",
+        "image": "https://www.bitcode.it/images/logo.webp",
+        "description": "Laboratori di coding, robotica educativa e intelligenza artificiale per ragazzi dagli 8 ai 16 anni a Brescia.",
+        "priceRange": "€90 - €150",
+        "telephone": "+393703069215",
+        "email": "info@bitcode.it",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Piazzetta SS. Francesco e Chiara, 1",
+          "addressLocality": "Brescia",
+          "addressRegion": "BS",
+          "postalCode": "25121",
+          "addressCountry": "IT"
+        },
+        "geo": { "@type": "GeoCoordinates", "latitude": 45.5416, "longitude": 10.2118 },
+        "sameAs": ["https://www.instagram.com/bitcode.it/", "https://wa.me/393703069215"],
+        "vatID": "IT04701410989",
+        "areaServed": { "@type": "City", "name": "Brescia" },
+        "openingHoursSpecification": [
+          { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "10:00", "closes": "11:30" },
+          { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "15:00", "closes": "16:30" }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Corsi bitcode - Inverno 2026",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Course",
+                "name": "CODE ADVENTURE - XMAS TIME!",
+                "description": "Quattro mattine di creatività e tecnologia: costruzione di robot LEGO SPIKE Prime, coding a blocchi, sfide e missioni a squadre.",
+                "provider": { "@id": "https://www.bitcode.it/#brescia" },
+                "audience": { "@type": "PeopleAudience", "suggestedMinAge": 7, "suggestedMaxAge": 13 }
+              },
+              "price": "130",
+              "priceCurrency": "EUR",
+              "availability": "https://schema.org/InStock"
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Course",
+                "name": "Spike Prime Lab",
+                "description": "Costruisci e programma robot con mattoncini LEGO Technic, motori e sensori.",
+                "provider": { "@id": "https://www.bitcode.it/#brescia" },
+                "audience": { "@type": "PeopleAudience", "suggestedMinAge": 8, "suggestedMaxAge": 13 }
+              },
+              "price": "140",
+              "priceCurrency": "EUR",
+              "availability": "https://schema.org/InStock"
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Course",
+                "name": "Arduino Base",
+                "description": "Progetti elettronici interattivi: semafori intelligenti, stazioni meteo, robot su ruote.",
+                "provider": { "@id": "https://www.bitcode.it/#brescia" },
+                "audience": { "@type": "PeopleAudience", "suggestedMinAge": 12, "suggestedMaxAge": 16 }
+              },
+              "price": "150",
+              "priceCurrency": "EUR",
+              "availability": "https://schema.org/InStock"
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Course",
+                "name": "Micro:bit Lab",
+                "description": "Programma il micro:bit per creare giochi, contapassi e termometri.",
+                "provider": { "@id": "https://www.bitcode.it/#brescia" },
+                "audience": { "@type": "PeopleAudience", "suggestedMinAge": 8, "suggestedMaxAge": 13 }
+              },
+              "price": "140",
+              "priceCurrency": "EUR",
+              "availability": "https://schema.org/OutOfStock"
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Course",
+                "name": "Open Roberta Lab",
+                "description": "Programmazione virtuale di robot LEGO, micro:bit e NAO con piattaforma cloud.",
+                "provider": { "@id": "https://www.bitcode.it/#brescia" },
+                "audience": { "@type": "PeopleAudience", "suggestedMinAge": 8, "suggestedMaxAge": 13 }
+              },
+              "price": "90",
+              "priceCurrency": "EUR",
+              "availability": "https://schema.org/OutOfStock"
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Course",
+                "name": "ROBOGREST 2027 - Campo estivo",
+                "description": "Campo estivo a giornata intera (9:00-17:00): progettazione, costruzione e programmazione di robot. Una settimana, lun-ven.",
+                "provider": { "@id": "https://www.bitcode.it/#brescia" },
+                "audience": { "@type": "PeopleAudience", "suggestedMinAge": 7, "suggestedMaxAge": 13 }
+              },
+              "price": "150",
+              "priceCurrency": "EUR",
+              "availability": "https://schema.org/OutOfStock"
+            }
+          ]
+        }
+      },
+      {
+        "@type": ["EducationalOrganization", "LocalBusiness"],
+        "@id": "https://www.bitcode.it/#cellatica",
+        "name": "bitcode - Sede Cellatica",
+        "alternateName": "bitcode",
+        "url": "https://www.bitcode.it",
+        "logo": "https://www.bitcode.it/images/logo.webp",
+        "image": "https://www.bitcode.it/images/logo.webp",
+        "description": "Laboratori pomeridiani di coding e robotica educativa per ragazzi a Cellatica (Brescia). LEGO Spike Prime, micro:bit, Arduino.",
+        "priceRange": "€90 - €150",
+        "telephone": "+393703069215",
+        "email": "info@bitcode.it",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Via Industriale, Traversa Prima 15",
+          "addressLocality": "Cellatica",
+          "addressRegion": "BS",
+          "postalCode": "25060",
+          "addressCountry": "IT"
+        },
+        "sameAs": ["https://www.instagram.com/bitcode.it/", "https://wa.me/393703069215"],
+        "vatID": "IT04701410989",
+        "areaServed": { "@type": "City", "name": "Cellatica" },
+        "openingHoursSpecification": [
+          { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Thursday", "Friday"], "opens": "16:15", "closes": "17:45" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://www.bitcode.it/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Da che età si può partecipare?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Dagli 8 ai 16 anni, con percorsi divisi per fascia d'età. Il campo estivo ROBOGREST è aperto dai 7 anni." }
+          },
+          {
+            "@type": "Question",
+            "name": "Dove si svolgono i laboratori?",
+            "acceptedAnswer": { "@type": "Answer", "text": "A Brescia, in Piazzetta SS. Francesco e Chiara 1 (Centro Aperto Sandro Marelli), e a Cellatica in Via Industriale Traversa Prima 15." }
+          },
+          {
+            "@type": "Question",
+            "name": "I kit sono inclusi?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Sì, tutti i kit — LEGO Spike Prime, Arduino, micro:bit — sono forniti da noi. Serve solo portare un tablet o un computer." }
+          },
+          {
+            "@type": "Question",
+            "name": "Quanti ragazzi ci sono per gruppo?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Massimo 8 ragazzi per gruppo. È il numero che ci permette di seguire ognuno senza che nessuno resti indietro o si annoi." }
+          },
+          {
+            "@type": "Question",
+            "name": "Si può provare prima di iscriversi?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Sì. La prima lezione è di prova e gratuita. Se dopo non convince, non c'è nessun impegno." }
+          },
+          {
+            "@type": "Question",
+            "name": "Organizzate feste di compleanno a tema robotica?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Sì, feste di 2 ore per bambini dagli 8 anni, nella nostra sede o a casa vostra. Kit inclusi, fino a 10 bambini. Scrivici su WhatsApp con data, età e numero di partecipanti." }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
+
 <body>
 
-<header class="header">
-  <div class="container header-inner">
-    <a href="#top" class="brand" aria-label="bitcode — torna in cima">
-      <img src="images/logo2.webp" alt="" width="44" height="44" class="brand-logo">
-      <span class="brand-name"><b>bit</b>code.it</span>
-    </a>
+  <!-- ==================== HEADER (fisso) ==================== -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="bitcode — torna in cima">
+        <img src="images/logo2.webp" alt="" width="44" height="44" class="brand-logo">
+        <span class="brand-name"><b>bit</b>code.it</span>
+      </a>
 
-    <nav class="nav-desktop" aria-label="Navigazione principale">
-      <a href="#metodo">Metodo</a>
-      <a href="#strumenti">Strumenti</a>
-      <a href="#corsi">Corsi</a>
-      <a href="#scuole">Scuole</a>
-      <a href="#contatti">Contatti</a>
-    </nav>
+      <nav class="nav-desktop" aria-label="Navigazione principale">
+        <a href="#metodo">Metodo</a>
+        <a href="#strumenti">Strumenti</a>
+        <a href="#corsi">Corsi</a>
+        <a href="#scuole">Scuole</a>
+        <a href="#contatti">Contatti</a>
+      </nav>
 
-    <a href="#contatti" class="btn btn-primary btn-sm header-cta js-open-modal">Prenota una prova</a>
+      <a href="#contatti" class="btn btn-primary btn-sm header-cta js-open-modal">Prenota una prova</a>
 
-    <button class="menu-toggle" type="button" aria-label="Apri menu" aria-expanded="false" aria-controls="navMobile">
-      <span></span><span></span>
-    </button>
-  </div>
-</header>
-
-<nav id="navMobile" class="nav-mobile" aria-label="Menu mobile">
-  <a href="#metodo">Metodo</a>
-  <a href="#strumenti">Strumenti</a>
-  <a href="#corsi">Corsi</a>
-  <a href="#scuole">Nelle scuole</a>
-  <a href="#recensioni">Recensioni</a>
-  <a href="#contatti">Contatti</a>
-  <a href="#contatti" class="btn btn-primary btn-sm header-cta js-open-modal" aria-hidden="true" tabindex="-1">Prenota una prova</a></nav>
-
-<main id="top">
-
-  <!-- HERO -->
-  <section class="hero">
-    <div class="container hero-inner">
-      <div class="hero-content">
-        <p class="eyebrow">Brescia · Cellatica</p>
-        <h1>Coding e robotica: è tutto più bello se <em>costruisci un robot!</em></h1>
-        <p class="hero-lead">Laboratori per ragazzi dagli 8 ai 16 anni. Si impara costruendo robot che funzionano davvero.</p>
-        <div class="hero-actions">
-          <a href="#contatti" class="btn btn-primary js-open-modal">Prenota una prova gratuita</a>
-          <a href="#corsi" class="hero-secondary-link">Vedi i corsi attivi →</a>
-        </div>
-        <ul class="hero-facts">
-          <li><strong>Max 8</strong> ragazzi per gruppo</li>
-          <li><strong>Kit inclusi</strong>, serve solo un tablet</li>
-          <li><strong>Prima lezione</strong> di prova gratuita</li>
-        </ul>
-      </div>
-      <div class="hero-visual">
-        <div class="hero-image-wrap">
-          <img src="images/lab-foto1.webp" alt="Ragazzi al lavoro su un robot durante un laboratorio bitcode" width="800" height="1000" loading="eager" fetchpriority="high">
-        </div>
-        <div class="hero-quote">
-          <p>"Mio figlio aspetta il pomeriggio di robotica per tutta la settimana."</p>
-          <span>— Sara, genitore</span>
-        </div>
-      </div>
+      <button class="menu-toggle" type="button" aria-label="Apri menu" aria-expanded="false" aria-controls="navMobile">
+        <span></span><span></span>
+      </button>
     </div>
-  </section>
+  </header>
 
-  <!-- APPROCCIO -->
-  <section id="metodo" class="section">
-    <div class="container">
-      <div class="section-intro">
-        <p class="eyebrow">Come lavoriamo</p>
-        <h2>Non insegniamo a usare la tecnologia. Insegniamo a costruirla.</h2>
-        <p class="section-lead">Ogni laboratorio parte da una domanda concreta e finisce con un oggetto che funziona. I ragazzi progettano, sbagliano, correggono e migliorano. Il tutor guida senza fare al posto loro.</p>
-      </div>
+  <!-- ==================== NAVIGAZIONE MOBILE ==================== -->
+  <nav id="navMobile" class="nav-mobile" aria-label="Menu mobile">
+    <a href="#metodo">Metodo</a>
+    <a href="#strumenti">Strumenti</a>
+    <a href="#corsi">Corsi</a>
+    <a href="#scuole">Nelle scuole</a>
+    <a href="#recensioni">Recensioni</a>
+    <a href="#contatti">Contatti</a>
+    <a href="#contatti" class="btn btn-primary btn-sm header-cta js-open-modal" aria-hidden="true" tabindex="-1">Prenota una prova</a>
+  </nav>
 
-      <div class="cycle">
-  <div class="cy-ring" aria-hidden="true">
-    <div class="cy-orbit"></div>
-    <svg class="cy-icon" viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 0 1-15.5 6.2L3 16"/><path d="M3 21v-5h5"/><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8"/><path d="M21 3v5h-5"/></svg>
-    <span class="cy-node n1">1</span><span class="cy-node n2">2</span><span class="cy-node n3">3</span><span class="cy-node n4">4</span>
-  </div>
-  <article class="cy-card cy-1">
-    <h3><span class="cy-num" aria-hidden="true">1</span>Progettare</h3>
-    <p>Si parte da un problema reale: come fa un robot a evitare un ostacolo? Cosa serve perché un semaforo diventi intelligente?</p>
-  </article>
-  <article class="cy-card cy-2">
-    <h3><span class="cy-num" aria-hidden="true">2</span>Costruire</h3>
-    <p>Con LEGO Technic, Arduino o micro:bit i ragazzi assemblano il prototipo. Le mani imparano prima della teoria.</p>
-  </article>
-  <article class="cy-card cy-3">
-    <h3><span class="cy-num" aria-hidden="true">3</span>Programmare</h3>
-    <p>Blocchi visivi per i più piccoli, codice testuale per i più grandi. Si impara a pensare in modo strutturato.</p>
-  </article>
-  <article class="cy-card cy-4">
-    <h3><span class="cy-num" aria-hidden="true">4</span>Mettere alla prova</h3>
-    <p>Il robot gira davvero? Il semaforo cambia al momento giusto? Se non funziona, si torna indietro e si riprova.</p>
-  </article>
-</div>
-    </div>
-  </section>
+  <main id="top">
 
-  <!-- STRUMENTI -->
-  <section id="strumenti" class="section section-alt">
-    <div class="container">
-      <div class="section-intro">
-        <p class="eyebrow">Gli strumenti che usiamo</p>
-        <h2>Strumenti veri, non simulazioni.</h2>
-        <p class="section-lead">Ogni laboratorio ruota attorno a un kit specifico, scelto in base all'età e a cosa si vuole imparare. Tutti i kit sono inclusi nel corso.</p>
-      </div>
-
-      <div class="tl">
-        <div class="tl-list" role="tablist" aria-label="Strumenti">
-          <button type="button" role="tab" id="tl-tab-0" aria-controls="tl-panel-0" aria-selected="true" class="tl-orange"><b aria-hidden="true">01</b><span>LEGO Spike Prime<small>8–13 anni</small></span></button>
-          <button type="button" role="tab" id="tl-tab-1" aria-controls="tl-panel-1" aria-selected="false" class="tl-teal" tabindex="-1"><b aria-hidden="true">02</b><span>micro:bit<small>8–13 anni</small></span></button>
-          <button type="button" role="tab" id="tl-tab-2" aria-controls="tl-panel-2" aria-selected="false" class="tl-blue" tabindex="-1"><b aria-hidden="true">03</b><span>Arduino<small>12–16 anni</small></span></button>
-          <button type="button" role="tab" id="tl-tab-3" aria-controls="tl-panel-3" aria-selected="false" class="tl-purple" tabindex="-1"><b aria-hidden="true">04</b><span>Open Roberta Lab<small>8–13 anni</small></span></button>
+    <!-- ==================== HERO ==================== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <p class="eyebrow">Brescia · Cellatica</p>
+          <h1 id="hero-title">Coding e robotica: è tutto più bello se <em>costruisci un robot!</em></h1>
+          <p class="hero-lead">Laboratori per ragazzi dagli 8 ai 16 anni. Si impara costruendo robot che funzionano davvero.</p>
+          <div class="hero-actions">
+            <a href="#contatti" class="btn btn-primary js-open-modal">Prenota una prova gratuita</a>
+            <a href="#corsi" class="hero-secondary-link">Vedi i corsi attivi →</a>
+          </div>
+          <ul class="hero-facts">
+            <li><strong>Max 8</strong> ragazzi per gruppo</li>
+            <li><strong>Kit inclusi</strong>, serve solo un tablet</li>
+            <li><strong>Prima lezione</strong> di prova gratuita</li>
+          </ul>
         </div>
-        <div class="tl-stage">
-          <div role="tabpanel" id="tl-panel-0" aria-labelledby="tl-tab-0" class="tl-panel tl-orange" tabindex="0">
-            <div class="tl-vis"><div class="tl-disc"></div><img src="images/lego-spike-prime.webp" alt="Kit LEGO Spike Prime con mattoncini, motori e sensori" width="600" height="600" loading="lazy" decoding="async"></div>
-            <div class="tl-txt"><span class="tl-pill">8–13 anni</span><h3>LEGO Spike Prime</h3><p>Mattoncini Technic, motori e sensori. Il kit perfetto per iniziare: si costruisce con le mani, si programma a blocchi.</p></div>
+        <div class="hero-visual">
+          <div class="hero-image-wrap">
+            <img src="images/lab-foto1.webp" alt="Ragazzi al lavoro su un robot durante un laboratorio bitcode" width="800" height="1000" loading="eager" fetchpriority="high">
           </div>
-          <div role="tabpanel" id="tl-panel-1" aria-labelledby="tl-tab-1" class="tl-panel tl-teal" tabindex="0" hidden>
-            <div class="tl-vis"><div class="tl-disc"></div><img src="images/microbit-v2.webp" alt="Micro:bit, il piccolo computer tascabile della BBC" width="600" height="600" loading="lazy" decoding="async"></div>
-            <div class="tl-txt"><span class="tl-pill">8–13 anni</span><h3>micro:bit</h3><p>Il piccolo computer tascabile della BBC. Con 25 LED e sensori integrati si programmano giochi, strumenti musicali e contapassi.</p></div>
-          </div>
-          <div role="tabpanel" id="tl-panel-2" aria-labelledby="tl-tab-2" class="tl-panel tl-blue" tabindex="0" hidden>
-            <div class="tl-vis"><div class="tl-disc"></div><img src="images/arduino-uno.webp" alt="Scheda Arduino con breadboard, LED e fili" width="600" height="600" loading="lazy" decoding="async"></div>
-            <div class="tl-txt"><span class="tl-pill">12–16 anni</span><h3>Arduino</h3><p>La scheda che ha rivoluzionato il making. Elettronica vera, codice testuale, circuiti che prendono vita.</p></div>
-          </div>
-          <div role="tabpanel" id="tl-panel-3" aria-labelledby="tl-tab-3" class="tl-panel tl-purple" tabindex="0" hidden>
-            <div class="tl-vis"><div class="tl-disc"></div><img class="tl-shot" src="images/open-roberta-robots.webp" alt="Interfaccia di Open Roberta Lab con blocchi colorati" width="800" height="600" loading="lazy" decoding="async"></div>
-            <div class="tl-txt"><span class="tl-pill">8–13 anni</span><h3>Open Roberta Lab</h3><p>Piattaforma cloud per programmare robot virtuali — LEGO, micro:bit, NAO — direttamente dal browser, senza kit fisico.</p></div>
+          <div class="hero-quote">
+            <p>"Mio figlio aspetta il pomeriggio di robotica per tutta la settimana."</p>
+            <span>— Sara, genitore</span>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- CORSI -->
-  <section id="corsi" class="section">
-    <div class="container">
-      <div class="section-intro">
-        <p class="eyebrow">Inverno 2026 · Iscrizioni aperte</p>
-        <h2>Cinque percorsi, una sola idea: imparare facendo.</h2>
-        <p class="section-lead">Ogni corso è pensato per una fascia d'età precisa. Se non sei sicuro di quale scegliere, scrivici: ti aiutiamo a capire qual è il più adatto a tuo figlio o tua figlia.</p>
+    <!-- ==================== METODO ==================== -->
+    <section id="metodo" class="section" aria-labelledby="metodo-title">
+      <div class="container">
+        <div class="section-intro">
+          <p class="eyebrow">Come lavoriamo</p>
+          <h2 id="metodo-title">Non insegniamo a usare la tecnologia. Insegniamo a costruirla.</h2>
+          <p class="section-lead">Ogni laboratorio parte da una domanda concreta e finisce con un oggetto che funziona. I ragazzi progettano, sbagliano, correggono e migliorano. Il tutor guida senza fare al posto loro.</p>
+        </div>
+
+        <!-- Ciclo di apprendimento: anello centrale + 4 fasi -->
+        <div class="cycle">
+          <div class="cy-ring" aria-hidden="true">
+            <div class="cy-orbit"></div>
+            <svg class="cy-icon" viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 12a9 9 0 0 1-15.5 6.2L3 16"/>
+              <path d="M3 21v-5h5"/>
+              <path d="M3 12a9 9 0 0 1 15.5-6.2L21 8"/>
+              <path d="M21 3v5h-5"/>
+            </svg>
+            <span class="cy-node n1">1</span>
+            <span class="cy-node n2">2</span>
+            <span class="cy-node n3">3</span>
+            <span class="cy-node n4">4</span>
+          </div>
+          <article class="cy-card cy-1">
+            <h3><span class="cy-num" aria-hidden="true">1</span>Progettare</h3>
+            <p>Si parte da un problema reale: come fa un robot a evitare un ostacolo? Cosa serve perché un semaforo diventi intelligente?</p>
+          </article>
+          <article class="cy-card cy-2">
+            <h3><span class="cy-num" aria-hidden="true">2</span>Costruire</h3>
+            <p>Con LEGO Technic, Arduino o micro:bit i ragazzi assemblano il prototipo. Le mani imparano prima della teoria.</p>
+          </article>
+          <article class="cy-card cy-3">
+            <h3><span class="cy-num" aria-hidden="true">3</span>Programmare</h3>
+            <p>Blocchi visivi per i più piccoli, codice testuale per i più grandi. Si impara a pensare in modo strutturato.</p>
+          </article>
+          <article class="cy-card cy-4">
+            <h3><span class="cy-num" aria-hidden="true">4</span>Mettere alla prova</h3>
+            <p>Il robot gira davvero? Il semaforo cambia al momento giusto? Se non funziona, si torna indietro e si riprova.</p>
+          </article>
+        </div>
       </div>
+    </section>
 
-      <div class="pc-grid">
-        <article class="pcard pc-orange pc-feat">
-          <span class="pc-badge">Iscrizioni aperte</span>
-          <div class="pc-visual"><img src="images/spike-prime-hero.webp" alt="Robot LEGO Spike Prime preassemblato" width="800" height="600" loading="lazy" decoding="async"></div>
-          <div class="pc-main">
-            <div class="pc-body">
-              <p class="pc-tag">7–13 anni · 4 incontri</p>
-              <h3>🎄CODE ADVENTURE – XMAS TIME!🎅</h3>
-              <p class="pc-desc">Quattro mattine all'insegna della creatività, della tecnologia e del divertimento! I ragazzi potranno: costruire il proprio robot con LEGO® Education SPIKE Prime, programmare sensori e motori con il coding a blocchi, mettere alla prova il robot affrontando sfide e missioni, imparare divertendosi, sperimentando e lavorando in squadra..</p>
-              <ul class="pc-meta"><li>📅 28 – 31 DICEMBRE · Brescia</li><li>🕣 Dalle 8:30 alle 10:30</li></ul>
+    <!-- ==================== STRUMENTI (tab: stati gestiti da script.js) ==================== -->
+    <section id="strumenti" class="section section-alt" aria-labelledby="strumenti-title">
+      <div class="container">
+        <div class="section-intro">
+          <p class="eyebrow">Gli strumenti che usiamo</p>
+          <h2 id="strumenti-title">Strumenti veri, non simulazioni.</h2>
+          <p class="section-lead">Ogni laboratorio ruota attorno a un kit specifico, scelto in base all'età e a cosa si vuole imparare. Tutti i kit sono inclusi nel corso.</p>
+        </div>
+
+        <div class="tl">
+          <div class="tl-list" role="tablist" aria-label="Strumenti">
+            <button type="button" role="tab" id="tl-tab-0" aria-controls="tl-panel-0" aria-selected="true" class="tl-orange">
+              <b aria-hidden="true">01</b><span>LEGO Spike Prime<small>8–13 anni</small></span>
+            </button>
+            <button type="button" role="tab" id="tl-tab-1" aria-controls="tl-panel-1" aria-selected="false" class="tl-teal" tabindex="-1">
+              <b aria-hidden="true">02</b><span>micro:bit<small>8–13 anni</small></span>
+            </button>
+            <button type="button" role="tab" id="tl-tab-2" aria-controls="tl-panel-2" aria-selected="false" class="tl-blue" tabindex="-1">
+              <b aria-hidden="true">03</b><span>Arduino<small>12–16 anni</small></span>
+            </button>
+            <button type="button" role="tab" id="tl-tab-3" aria-controls="tl-panel-3" aria-selected="false" class="tl-purple" tabindex="-1">
+              <b aria-hidden="true">04</b><span>Open Roberta Lab<small>8–13 anni</small></span>
+            </button>
+          </div>
+
+          <div class="tl-stage">
+            <div role="tabpanel" id="tl-panel-0" aria-labelledby="tl-tab-0" class="tl-panel tl-orange" tabindex="0">
+              <div class="tl-vis">
+                <div class="tl-disc"></div>
+                <img src="images/lego-spike-prime.webp" alt="Kit LEGO Spike Prime con mattoncini, motori e sensori" width="600" height="600" loading="lazy" decoding="async">
+              </div>
+              <div class="tl-txt">
+                <span class="tl-pill">8–13 anni</span>
+                <h3>LEGO Spike Prime</h3>
+                <p>Mattoncini Technic, motori e sensori. Il kit perfetto per iniziare: si costruisce con le mani, si programma a blocchi.</p>
+              </div>
             </div>
-            <div class="pc-strip"><span class="pc-price">€130</span><a href="#contatti" class="course-link pc-btn" data-course="Spike Prime Lab">Iscriviti →</a></div>
-          </div>
-        </article>
-
-         <article class="pcard pc-purple">
-          <span class="pc-badge">Iscrizioni aperte</span>
-          <div class="pc-visual"><img src="images/lego-spike-prime.webp" alt="Robot LEGO Spike Prime preassemblato" width="800" height="600" loading="lazy" decoding="async"></div>
-          <div class="pc-main">
-            <div class="pc-body">
-              <p class="pc-tag">8–13 anni · 6 incontri</p>
-              <h3>Spike Prime Lab</h3>
-              <p class="pc-desc">Costruzione e programmazione di robot con LEGO Technic, motori e sensori. Veicoli autonomi, bracci robotici, macchine interattive. Il corso più richiesto.</p>
-              <ul class="pc-meta"><li>Sabato 10:00–11:30 · Brescia</li><li>Gio/Ven 16:15–17:45 · Cellatica</li></ul>
+            <div role="tabpanel" id="tl-panel-1" aria-labelledby="tl-tab-1" class="tl-panel tl-teal" tabindex="0" hidden>
+              <div class="tl-vis">
+                <div class="tl-disc"></div>
+                <img src="images/microbit-v2.webp" alt="Micro:bit, il piccolo computer tascabile della BBC" width="600" height="600" loading="lazy" decoding="async">
+              </div>
+              <div class="tl-txt">
+                <span class="tl-pill">8–13 anni</span>
+                <h3>micro:bit</h3>
+                <p>Il piccolo computer tascabile della BBC. Con 25 LED e sensori integrati si programmano giochi, strumenti musicali e contapassi.</p>
+              </div>
             </div>
-            <div class="pc-strip"><span class="pc-price">€140</span><a href="#contatti" class="course-link pc-btn" data-course="Spike Prime Lab">Iscriviti →</a></div>
-          </div>
-        </article>
-        
-        <article class="pcard pc-blue">
-          <span class="pc-badge">Iscrizioni aperte</span>
-          <div class="pc-visual"><img src="images/arduino-uno.webp" alt="Pin I/O della scheda Arduino" width="800" height="600" loading="lazy" decoding="async"></div>
-          <div class="pc-main">
-            <div class="pc-body">
-              <p class="pc-tag">12–16 anni · 5 incontri</p>
-              <h3>Arduino Base</h3>
-              <p class="pc-desc">Elettronica e programmazione in codice testuale. Semafori intelligenti, stazioni meteo, robot su ruote. Per chi vuole fare il salto verso la vera programmazione.</p>
-              <ul class="pc-meta"><li>Sabato 10:00–11:30 · Brescia</li></ul>
+            <div role="tabpanel" id="tl-panel-2" aria-labelledby="tl-tab-2" class="tl-panel tl-blue" tabindex="0" hidden>
+              <div class="tl-vis">
+                <div class="tl-disc"></div>
+                <img src="images/arduino-uno.webp" alt="Scheda Arduino con breadboard, LED e fili" width="600" height="600" loading="lazy" decoding="async">
+              </div>
+              <div class="tl-txt">
+                <span class="tl-pill">12–16 anni</span>
+                <h3>Arduino</h3>
+                <p>La scheda che ha rivoluzionato il making. Elettronica vera, codice testuale, circuiti che prendono vita.</p>
+              </div>
             </div>
-            <div class="pc-strip"><span class="pc-price">€150</span><a href="#contatti" class="course-link pc-btn" data-course="Arduino Base">Iscriviti →</a></div>
-          </div>
-        </article>
-
-        <article class="pcard pc-teal">
-          <span class="pc-badge">Prossima edizione in arrivo</span>
-          <div class="pc-visual"><img src="images/microbit-v2.webp" alt="Pin I/O della scheda micro:bit" width="800" height="600" loading="lazy" decoding="async"></div>
-          <div class="pc-main">
-            <div class="pc-body">
-              <p class="pc-tag">8–13 anni · 6 incontri</p>
-              <h3>Micro:bit Lab</h3>
-              <p class="pc-desc">Il piccolo computer tascabile della BBC. Contapassi, termometri, giochi, strumenti musicali. Si programma a blocchi, JavaScript o Python.</p>
-              <ul class="pc-meta"><li>Sabato 10:00–11:30 · Brescia</li></ul>
+            <div role="tabpanel" id="tl-panel-3" aria-labelledby="tl-tab-3" class="tl-panel tl-purple" tabindex="0" hidden>
+              <div class="tl-vis">
+                <div class="tl-disc"></div>
+                <img class="tl-shot" src="images/open-roberta-robots.webp" alt="Interfaccia di Open Roberta Lab con blocchi colorati" width="800" height="600" loading="lazy" decoding="async">
+              </div>
+              <div class="tl-txt">
+                <span class="tl-pill">8–13 anni</span>
+                <h3>Open Roberta Lab</h3>
+                <p>Piattaforma cloud per programmare robot virtuali — LEGO, micro:bit, NAO — direttamente dal browser, senza kit fisico.</p>
+              </div>
             </div>
-            <div class="pc-strip"><span class="pc-price">€140</span><a href="#contatti" class="course-link pc-btn" data-course="Micro:bit Lab">Avvisami →</a></div>
-          </div>
-        </article>
-
-        <article class="pcard pc-pink">
-          <span class="pc-badge">Iscrizioni chiuse</span>
-          <div class="pc-visual cover"><img src="images/lab-foto.webp" alt="Ragazzi che costruiscono un robot con LEGO Spike Prime" width="800" height="600" loading="lazy" decoding="async"></div>
-          <div class="pc-main">
-            <div class="pc-body">
-              <p class="pc-tag">7–13 anni · 9 giugno – 30 luglio</p>
-              <h3>ROBOGREST · Campo estivo 2027</h3>
-              <p class="pc-desc">Una settimana intera a progettare, costruire e programmare robot. Lun–ven, 9:00–17:00. Posti limitati, caparra €30.</p>
-              <ul class="pc-meta"><li>Brescia</li><li>5 giorni a settimana</li></ul>
-            </div>
-            <div class="pc-strip"><span class="pc-price">€150<small>/settimana</small></span><a href="#contatti" class="course-link pc-btn" data-course="ROBOGREST 2026">Lista d'attesa →</a></div>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- SCUOLE -->
-  <section id="scuole" class="section">
-    <div class="container">
-      <div class="section-intro section-intro-left">
-        <p class="eyebrow">Nelle scuole di Brescia</p>
-        <h2>Portiamo la robotica dove i ragazzi passano già le giornate.</h2>
-        <p class="section-lead">Ogni settimana teniamo laboratori di robotica in diverse scuole di Brescia, in collaborazione con <a href="https://www.club28bs.it" target="_blank" rel="noopener">Club 28 SSD</a>. Se sei un genitore e vuoi attivare un corso nella scuola di tuo figlio, scrivici.</p>
-      </div>
-
-<div class="sm">
-  <div class="sm-map" style="aspect-ratio:1000/1021" aria-hidden="true">
-    <svg viewBox="0 0 1000 1021" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg">
-      <g class="sm-neigh"><path d="M679,945 L701,991 L699,1019 L695,1035 L686,1049 L649,1054 L631,1066 L634,1090 L615,1101 L606,1086 L571,1084 L530,1090 L515,1073 L507,1031 L502,1028 L475,1024 L468,1054 L445,996 L460,997 L473,991 L519,932 L552,853 L565,849 L566,823 L559,801 L591,780 L606,779 L665,918 L678,947Z"/><path d="M1128,259 L1127,305 L1146,349 L1165,440 L1170,475 L1170,492 L1131,499 L1098,520 L1013,550 L966,577 L954,609 L950,639 L927,637 L907,598 L900,557 L846,493 L839,427 L841,411 L867,353 L889,330 L940,250 L1056,155 L1070,148 L1100,156 L1125,228Z"/><path d="M651,120 L602,123 L582,112 L537,74 L579,-38 L635,-124 L678,-162 L699,-175 L722,-137 L746,-37 L672,43 L647,107Z"/><path d="M-68,1296 L-57,1288 L-54,1273 L-51,1198 L-52,1178 L-73,1121 L-82,1038 L-81,1004 L-55,978 L-37,965 L-30,962 L-19,965 L-11,963 L9,951 L25,934 L52,938 L65,975 L82,994 L113,1018 L116,1018 L109,1041 L76,1091 L68,1120 L67,1144 L115,1155 L132,1177 L116,1245 L99,1272 L63,1354 L76,1388 L67,1425 L29,1413 L11,1438 L-7,1431 L-31,1398Z"/><path d="M-45,240 L-23,269 L-26,295 L8,340 L40,366 L20,392 L-30,386 L-55,482 L-76,477 L-161,443 L-178,431 L-169,385 L-204,363 L-245,357 L-246,309 L-263,279 L-266,266 L-227,201 L-178,230 L-143,234 L-130,220 L-75,206Z"/><path d="M-30,962 L-24,953 L-16,911 L-16,852 L-39,820 L-41,807 L-30,767 L-4,710 L11,661 L21,659 L115,606 L102,693 L100,729 L110,782 L150,811 L163,817 L52,938 L25,934 L9,951 L-11,963 L-19,965Z"/><path d="M634,1090 L631,1066 L649,1054 L686,1049 L695,1035 L699,1019 L701,991 L679,945 L735,878 L770,844 L813,860 L849,881 L948,967 L985,946 L1014,923 L1021,905 L1040,879 L1056,898 L1080,917 L1119,962 L1128,976 L1209,1018 L1161,1096 L1123,1071 L1100,1100 L1048,1182 L1051,1210 L1024,1294 L984,1293 L986,1246 L957,1221 L851,1187 L837,1180 L799,1178 L727,1192 L684,1162 L649,1119Z"/><path d="M308,209 L254,230 L243,265 L226,303 L192,336 L150,361 L142,357 L181,302 L185,240 L171,193 L166,191 L161,180 L160,125 L214,77 L235,48 L238,29 L285,37 L359,66 L341,97 L338,124 L320,194Z"/><path d="M487,104 L482,146 L462,195 L442,231 L429,233 L430,222 L369,208 L308,209 L320,194 L338,124 L341,97 L359,66 L381,46 L379,29 L385,14 L394,-2 L410,-16 L452,-2 L488,37 L493,51Z"/><path d="M699,-175 L678,-162 L635,-124 L579,-38 L537,74 L487,104 L493,51 L490,40 L454,-1 L432,-10 L410,-16 L394,-2 L380,27 L381,46 L359,66 L285,37 L253,30 L237,30 L224,-70 L214,-113 L216,-179 L220,-180 L232,-173 L278,-159 L291,-158 L356,-163 L384,-169 L441,-192 L456,-202 L483,-245 L505,-294 L525,-305 L547,-306 L573,-272 L626,-227 L673,-220 L679,-202Z"/><path d="M163,817 L203,825 L273,854 L327,860 L341,866 L344,892 L332,937 L326,975 L338,1009 L318,1055 L310,1065 L268,1064 L209,1070 L164,1047 L138,1027 L113,1018 L82,994 L65,975 L52,938Z"/><path d="M142,357 L105,403 L20,392 L40,366 L8,340 L-26,295 L-23,269 L-45,240 L-24,222 L-28,181 L-49,121 L-21,84 L-14,22 L-25,17 L-22,-49 L30,-158 L40,-153 L55,-196 L51,-205 L66,-251 L110,-277 L116,-252 L108,-232 L110,-220 L113,-216 L124,-210 L133,-213 L160,-232 L176,-247 L220,-180 L214,-176 L214,-113 L224,-70 L237,30 L235,48 L214,77 L160,125 L161,180 L166,191 L171,193 L185,240 L181,302Z"/><path d="M1070,148 L1056,155 L940,250 L889,330 L879,340 L876,341 L854,319 L812,296 L789,292 L752,272 L702,217 L705,177 L648,115 L650,96 L666,55 L675,39 L746,-37 L722,-137 L679,-202 L749,-202 L782,-181 L811,-168 L855,-194 L878,-155 L921,-65 L997,-23 L1046,-4 L1095,-6 L1099,-10 L1106,15 L1087,105Z"/><path d="M407,1203 L386,1199 L321,1202 L194,1259 L181,1261 L146,1258 L116,1245 L132,1177 L115,1155 L67,1144 L68,1120 L76,1091 L109,1041 L116,1018 L138,1027 L164,1047 L209,1070 L268,1064 L310,1065 L326,1037 L362,1031 L409,991 L445,996 L468,1054 L481,1053 L446,1155Z"/><path d="M927,637 L950,639 L954,609 L966,577 L1013,550 L1098,520 L1131,499 L1140,497 L1170,492 L1173,517 L1166,622 L1169,691 L1176,717 L1184,732 L1108,823 L1056,898 L1040,879 L1021,905 L1014,923 L985,946 L948,967 L849,881 L813,860 L881,816 L902,791 L889,771 L910,667 L922,671 L927,652Z"/><path d="M-45,240 L-75,206 L-130,220 L-143,234 L-178,230 L-227,201 L-210,166 L-190,142 L-178,139 L-170,119 L-183,99 L-260,36 L-255,13 L-273,-4 L-271,-33 L-262,-80 L-268,-105 L-172,-101 L-163,-95 L-144,-92 L-127,-93 L-123,-100 L-98,-104 L-56,-106 L2,-103 L-22,-49 L-25,17 L-14,22 L-21,84 L-49,121 L-28,181 L-24,222Z"/><path d="M105,403 L88,428 L73,466 L159,505 L190,490 L216,463 L227,447 L243,464 L169,579 L142,596 L115,606 L21,659 L30,609 L16,588 L-113,549 L-110,464 L-55,482 L-30,386Z"/><path d="M559,801 L566,823 L565,849 L552,853 L519,932 L473,991 L454,998 L409,991 L362,1031 L326,1037 L338,1009 L326,975 L336,925 L347,926 L387,911 L402,902 L411,890 L447,776 L492,762 L539,783Z"/><path d="M-41,807 L-50,833 L-81,895 L-96,906 L-114,905 L-145,915 L-164,964 L-190,1010 L-199,980 L-220,941 L-227,934 L-228,924 L-202,901 L-174,910 L-162,866 L-211,824 L-237,806 L-259,796 L-265,788 L-263,769 L-257,753 L-217,696 L-182,627 L-164,542 L-114,549 L16,588 L30,609 L21,659 L11,661 L-4,710 L-30,767Z"/></g>
-      <path class="sm-city" d="M679,945 L678,947 L665,918 L606,779 L591,780 L572,790 L559,801 L539,783 L492,762 L447,776 L436,807 L418,874 L411,890 L402,902 L387,911 L347,926 L336,925 L344,892 L341,866 L327,860 L273,854 L203,825 L163,817 L150,811 L110,782 L100,729 L102,693 L115,606 L142,596 L169,579 L243,464 L227,447 L216,463 L190,490 L159,505 L73,466 L73,464 L88,428 L98,411 L142,357 L150,361 L192,336 L226,303 L243,265 L254,230 L308,209 L369,208 L430,222 L429,233 L442,231 L462,195 L482,146 L485,131 L487,104 L537,74 L582,112 L602,123 L651,120 L705,177 L702,217 L752,272 L766,282 L789,292 L812,296 L854,319 L876,341 L867,353 L842,407 L839,427 L842,468 L846,493 L900,557 L907,598 L927,637 L927,652 L924,666 L922,671 L910,667 L907,680 L889,774 L902,791 L893,803 L881,816 L813,860 L797,855 L770,844 L735,878Z"/>
-      <circle class="sm-center" cx="482" cy="473" r="9"/>
-    </svg>
-      <span class="sm-pin sm-blue sm-l" data-s="torricella" style="left:32.4%;top:38.9%"><i></i><b>Torricella</b></span>
-      <span class="sm-pin sm-pink sm-l" data-s="casazza" style="left:52.6%;top:17.0%"><i></i><b>Casazza</b></span>
-      <span class="sm-pin sm-teal sm-l" data-s="melzi" style="left:42.3%;top:30.5%"><i></i><b>Melzi</b></span>
-      <span class="sm-pin sm-purple sm-r" data-s="titospri" style="left:46.8%;top:41.5%"><i></i><b>Tito Speri</b></span>
-      <span class="sm-pin sm-blue sm-r" data-s="quasimodo" style="left:70.5%;top:39.2%"><i></i><b>Quasimodo</b></span>
-      <span class="sm-pin sm-sun sm-r" data-s="latua" style="left:45.1%;top:50.9%"><i>?</i><b>La tua</b></span>
-  </div>
-  <ul class="sm-list">
-    <li class="sm-row sm-blue" data-s="torricella"><span class="sm-dot" aria-hidden="true"></span><span class="scuola-name">Torricella</span><span class="scuola-status">✅</span></li>
-    <li class="sm-row sm-pink" data-s="casazza"><span class="sm-dot" aria-hidden="true"></span><span class="scuola-name">Casazza</span><span class="scuola-status">✅</span></li>
-    <li class="sm-row sm-teal" data-s="melzi"><span class="sm-dot" aria-hidden="true"></span><span class="scuola-name">Melzi</span><span class="scuola-status">✅</span></li>
-    <li class="sm-row sm-purple" data-s="titospri"><span class="sm-dot" aria-hidden="true"></span><span class="scuola-name">Tito Speri</span><span class="scuola-status">✅</span></li>
-    <li class="sm-row sm-blue" data-s="quasimodo"><span class="sm-dot" aria-hidden="true"></span><span class="scuola-name">Quasimodo</span><span class="scuola-status">✅</span></li>
-    <li class="sm-row sm-sun" data-s="latua"><span class="sm-dot" aria-hidden="true"></span><span class="scuola-name">La tua</span><span class="scuola-status scuola-status-soon">In partenza</span></li>
-  </ul>
-</div>
-      <div class="scuole-cta">
-        <p>Vuoi attivare un laboratorio nella scuola di tuo figlio? Il comitato genitori può contattarci direttamente.</p>
-        <a href="mailto:info@bitcode.it?subject=Collaborazione%20scuola" class="btn btn-outline">Scrivici per la tua scuola</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- RECENSIONI -->
-  <section id="recensioni" class="section section-alt">
-    <div class="container">
-      <div class="section-intro">
-        <p class="eyebrow">Dicono di noi</p>
-        <h2>Le famiglie che ci hanno già provato.</h2>
-      </div>
-
-      <div class="reviews">
-        <blockquote class="review">
-          <p>"Mio figlio si è trovato molto bene e infatti ha voluto tornare per altri corsi."</p>
-          <footer>Enrico B. <span>· Brescia</span></footer>
-        </blockquote>
-        <blockquote class="review">
-          <p>"Mia figlia ha frequentato una settimana di Robogrest questa estate. È stata un'esperienza fantastica! Ci andava ogni giorno con grande entusiasmo e ha imparato tante cose, penso di ripetere l'esperienza anche l'anno prossimo."</p>
-          <footer>Silvana P. <span>· Brescia</span></footer>
-        </blockquote>
-        <blockquote class="review">
-          <p>"Ha apprezzato molto le attività pratiche e il modo coinvolgente con cui sono state proposte. È stata per lui un'esperienza davvero divertente e stimolante. Un corso sicuramente consigliato, ben organizzato e adatto ai bambini curiosi e appassionati di tecnologia!"</p>
-          <footer>Loretta P. <span>· Brescia</span></footer>
-        </blockquote>
-      </div>
-
-      <div class="reviews-link">
-        <a href="https://maps.app.goo.gl/wsnW4U137ytZDQqL8" class="link-arrow" target="_blank" rel="noopener">Leggi tutte le recensioni su Google →</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- FAQ -->
-  <section id="faq" class="section">
-    <div class="container container-narrow">
-      <div class="section-intro section-intro-left">
-        <p class="eyebrow">Domande frequenti</p>
-        <h2>Le cose che i genitori ci chiedono più spesso.</h2>
-      </div>
-
-      <div class="faq">
-        <details>
-          <summary>Da che età si può partecipare?</summary>
-          <p>Dagli 8 ai 16 anni, con percorsi divisi per fascia d'età. Il campo estivo ROBOGREST è aperto dai 7 anni.</p>
-        </details>
-        <details>
-          <summary>Dove si svolgono i laboratori?</summary>
-          <p>A Brescia, in Piazzetta SS. Francesco e Chiara 1 (Centro Aperto Sandro Marelli), e a Cellatica in Via Industriale Traversa Prima 15.</p>
-        </details>
-        <details>
-          <summary>I kit sono inclusi?</summary>
-          <p>Sì, tutti i kit — LEGO Spike Prime, Arduino, micro:bit — sono forniti da noi. Serve solo portare un tablet o un computer.</p>
-        </details>
-        <details>
-          <summary>Quanti ragazzi ci sono per gruppo?</summary>
-          <p>Massimo 8 ragazzi per gruppo. È il numero che ci permette di seguire ognuno senza che nessuno resti indietro o si annoi.</p>
-        </details>
-        <details>
-          <summary>Si può provare prima di iscriversi?</summary>
-          <p>Sì. La prima lezione è di prova e gratuita. Se dopo non convince, non c'è nessun impegno.</p>
-        </details>
-        <details>
-          <summary>Organizzate feste di compleanno a tema robotica?</summary>
-          <p>Sì, feste di 2 ore per bambini dagli 8 anni, nella nostra sede o a casa vostra. Kit inclusi, fino a 10 bambini. Scrivici su WhatsApp con data, età e numero di partecipanti.</p>
-        </details>
-      </div>
-    </div>
-  </section>
-
-  <!-- CONTATTI -->
-  <section id="contatti" class="section section-dark">
-    <div class="container">
-      <div class="contatti-grid">
-        <div class="contatti-intro">
-          <p class="eyebrow eyebrow-light">Contatti</p>
-          <h2>Parliamone. Anche solo per capire se fa per tuo figlio.</h2>
-          <p>Scrivici su WhatsApp, chiamaci, o vieni a trovarci in laboratorio. Ti rispondiamo entro 24 ore, di solito molto prima.</p>
-          <div class="contatti-actions">
-            <a href="#contatti" class="btn btn-primary js-open-modal">Compila il modulo di iscrizione</a>
-            <a href="https://wa.me/393703069215" class="btn btn-ghost-light" target="_blank" rel="noopener">Scrivi su WhatsApp</a>
-            <a href="mailto:info@bitcode.it" class="btn btn-ghost-light">info@bitcode.it</a>
           </div>
         </div>
+      </div>
+    </section>
 
-        <div class="contatti-info">
-          <div class="info-item"><span class="info-label">Telefono</span><a href="tel:+393703069215" class="info-value">+39 370 306 9215</a></div>
-          <div class="info-item"><span class="info-label">Email</span><a href="mailto:info@bitcode.it" class="info-value">info@bitcode.it</a></div>
-          <div class="info-item"><span class="info-label">Sede Brescia</span><span class="info-value">Piazzetta SS. Francesco e Chiara 1</span></div>
-          <div class="info-item"><span class="info-label">Sede Cellatica</span><span class="info-value">Via Industriale, Traversa Prima 15</span></div>
-          <div class="info-item"><span class="info-label">Instagram</span><a href="https://www.instagram.com/bitcode.it/" class="info-value" target="_blank" rel="noopener">@bitcode_laboratori</a></div>
+    <!-- ==================== CORSI ==================== -->
+    <section id="corsi" class="section" aria-labelledby="corsi-title">
+      <div class="container">
+        <div class="section-intro">
+          <p class="eyebrow">Inverno 2026 · Iscrizioni aperte</p>
+          <h2 id="corsi-title">Cinque percorsi, una sola idea: imparare facendo.</h2>
+          <p class="section-lead">Ogni corso è pensato per una fascia d'età precisa. Se non sei sicuro di quale scegliere, scrivici: ti aiutiamo a capire qual è il più adatto a tuo figlio o tua figlia.</p>
+        </div>
+
+        <div class="pc-grid">
+
+          <!-- Corso: Code Adventure Xmas -->
+          <article class="pcard pc-orange pc-feat">
+            <span class="pc-badge">Iscrizioni aperte</span>
+            <div class="pc-visual">
+              <img src="images/spike-prime-hero.webp" alt="Robot LEGO Spike Prime preassemblato" width="800" height="600" loading="lazy" decoding="async">
+            </div>
+            <div class="pc-main">
+              <div class="pc-body">
+                <p class="pc-tag">7–13 anni · 4 incontri</p>
+                <h3>🎄CODE ADVENTURE – XMAS TIME!🎅</h3>
+                <p class="pc-desc">Quattro mattine all'insegna della creatività, della tecnologia e del divertimento! I ragazzi potranno: costruire il proprio robot con LEGO® Education SPIKE Prime, programmare sensori e motori con il coding a blocchi, mettere alla prova il robot affrontando sfide e missioni, imparare divertendosi, sperimentando e lavorando in squadra.</p>
+                <ul class="pc-meta">
+                  <li>📅 28 – 31 DICEMBRE · Brescia</li>
+                  <li>🕣 Dalle 8:30 alle 10:30</li>
+                </ul>
+              </div>
+              <!-- TODO: data-course punta a "Spike Prime Lab": valutare opzione dedicata nel select + script.js -->
+              <div class="pc-strip">
+                <span class="pc-price">€130</span>
+                <a href="#contatti" class="course-link pc-btn" data-course="Spike Prime Lab">Iscriviti →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Corso: Spike Prime Lab -->
+          <article class="pcard pc-purple">
+            <span class="pc-badge">Iscrizioni aperte</span>
+            <div class="pc-visual">
+              <img src="images/lego-spike-prime.webp" alt="Robot LEGO Spike Prime preassemblato" width="800" height="600" loading="lazy" decoding="async">
+            </div>
+            <div class="pc-main">
+              <div class="pc-body">
+                <p class="pc-tag">8–13 anni · 6 incontri</p>
+                <h3>Spike Prime Lab</h3>
+                <p class="pc-desc">Costruzione e programmazione di robot con LEGO Technic, motori e sensori. Veicoli autonomi, bracci robotici, macchine interattive. Il corso più richiesto.</p>
+                <ul class="pc-meta">
+                  <li>Sabato 10:00–11:30 · Brescia</li>
+                  <li>Gio/Ven 16:15–17:45 · Cellatica</li>
+                </ul>
+              </div>
+              <div class="pc-strip">
+                <span class="pc-price">€140</span>
+                <a href="#contatti" class="course-link pc-btn" data-course="Spike Prime Lab">Iscriviti →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Corso: Arduino Base -->
+          <article class="pcard pc-blue">
+            <span class="pc-badge">Iscrizioni aperte</span>
+            <div class="pc-visual">
+              <img src="images/arduino-uno.webp" alt="Pin I/O della scheda Arduino" width="800" height="600" loading="lazy" decoding="async">
+            </div>
+            <div class="pc-main">
+              <div class="pc-body">
+                <p class="pc-tag">12–16 anni · 5 incontri</p>
+                <h3>Arduino Base</h3>
+                <p class="pc-desc">Elettronica e programmazione in codice testuale. Semafori intelligenti, stazioni meteo, robot su ruote. Per chi vuole fare il salto verso la vera programmazione.</p>
+                <ul class="pc-meta">
+                  <li>Sabato 10:00–11:30 · Brescia</li>
+                </ul>
+              </div>
+              <div class="pc-strip">
+                <span class="pc-price">€150</span>
+                <a href="#contatti" class="course-link pc-btn" data-course="Arduino Base">Iscriviti →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Corso: Micro:bit Lab (prossima edizione) -->
+          <article class="pcard pc-teal">
+            <span class="pc-badge">Prossima edizione in arrivo</span>
+            <div class="pc-visual">
+              <img src="images/microbit-v2.webp" alt="Pin I/O della scheda micro:bit" width="800" height="600" loading="lazy" decoding="async">
+            </div>
+            <div class="pc-main">
+              <div class="pc-body">
+                <p class="pc-tag">8–13 anni · 6 incontri</p>
+                <h3>Micro:bit Lab</h3>
+                <p class="pc-desc">Il piccolo computer tascabile della BBC. Contapassi, termometri, giochi, strumenti musicali. Si programma a blocchi, JavaScript o Python.</p>
+                <ul class="pc-meta">
+                  <li>Sabato 10:00–11:30 · Brescia</li>
+                </ul>
+              </div>
+              <div class="pc-strip">
+                <span class="pc-price">€140</span>
+                <a href="#contatti" class="course-link pc-btn" data-course="Micro:bit Lab">Avvisami →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Corso: ROBOGREST (lista d'attesa) -->
+          <article class="pcard pc-pink">
+            <span class="pc-badge">Iscrizioni chiuse</span>
+            <div class="pc-visual cover">
+              <img src="images/lab-foto.webp" alt="Ragazzi che costruiscono un robot con LEGO Spike Prime" width="800" height="600" loading="lazy" decoding="async">
+            </div>
+            <div class="pc-main">
+              <div class="pc-body">
+                <p class="pc-tag">7–13 anni · 9 giugno – 30 luglio</p>
+                <h3>ROBOGREST · Campo estivo 2027</h3>
+                <p class="pc-desc">Una settimana intera a progettare, costruire e programmare robot. Lun–ven, 9:00–17:00. Posti limitati, caparra €30.</p>
+                <ul class="pc-meta">
+                  <li>Brescia</li>
+                  <li>5 giorni a settimana</li>
+                </ul>
+              </div>
+              <!-- NB: data-course "ROBOGREST 2026" mantenuto per compatibilità con script.js (vedi select nel form) -->
+              <div class="pc-strip">
+                <span class="pc-price">€150<small>/settimana</small></span>
+                <a href="#contatti" class="course-link pc-btn" data-course="ROBOGREST 2026">Lista d'attesa →</a>
+              </div>
+            </div>
+          </article>
+
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-</main>
-
-<footer class="footer">
-  <div class="container footer-inner">
-    <div class="footer-brand">
-      <img src="images/logo2.webp" alt="" width="44" height="44" class="brand-logo">
-      <span class="brand-name"><b>bit</b>code.it</span>
-    </div>
-    <p class="footer-legal">P.IVA 04701410989 · © 2026 bitcode.it · sito senza cookie · <a href="/privacy.html">Privacy Policy</a></p>
-  </div>
-</footer>
-
-<!-- MODALE ISCRIZIONI -->
-<div id="enrollmentModal" class="enrollment-modal" role="dialog" aria-modal="true" aria-labelledby="enrollmentModalTitle" aria-hidden="true">
-  <div class="enrollment-modal-overlay"></div>
-  <div class="enrollment-modal-content">
-    <button class="enrollment-modal-close" id="closeEnrollmentModal" type="button" aria-label="Chiudi">
-      <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-    </button>
-
-    <div class="enrollment-modal-header">
-      <p class="eyebrow">Iscrizione</p>
-      <h2 id="enrollmentModalTitle">Prenota il tuo posto</h2>
-      <p>Scegli il corso preferito, ti richiamiamo entro 24 ore</p>
-    </div>
-
-    <div id="enrollmentErrorMessage" class="enrollment-message error-message" role="alert" style="display:none;">
-      <strong>Errore</strong>
-      <p id="enrollmentErrorText">Si è verificato un errore durante l'invio. Per favore, riprova o contattaci direttamente via WhatsApp.</p>
-    </div>
-
-    <form id="enrollmentForm" class="enrollment-form" action="https://api.web3forms.com/submit" method="POST">
-      <input type="hidden" name="access_key" value="14f89024-840b-4c4d-969a-4248a3a4ce21">
-      <input type="hidden" name="subject" value="Nuova Iscrizione BITCODE!">
-      <input type="hidden" name="from_name" value="BITCODE">
-      <input type="checkbox" name="botcheck" style="display:none;" tabindex="-1" autocomplete="off">
-
-      <div class="enrollment-form-section">
-        <div class="enrollment-form-section-title">Chi frequenta il laboratorio?</div>
-        <div class="enrollment-form-group">
-          <label for="studentName">Nome e Cognome *</label>
-          <input type="text" id="studentName" name="Nome_Studente" autocomplete="off" placeholder="Es. Marco Rossi" maxlength="120" required>
+    <!-- ==================== SCUOLE ==================== -->
+    <section id="scuole" class="section" aria-labelledby="scuole-title">
+      <div class="container">
+        <div class="section-intro section-intro-left">
+          <p class="eyebrow">Nelle scuole di Brescia</p>
+          <h2 id="scuole-title">Portiamo la robotica dove i ragazzi passano già le giornate.</h2>
+          <p class="section-lead">Ogni settimana teniamo laboratori di robotica in diverse scuole di Brescia, in collaborazione con <a href="https://www.club28bs.it" target="_blank" rel="noopener">Club 28 SSD</a>. Se sei un genitore e vuoi attivare un corso nella scuola di tuo figlio, scrivici.</p>
         </div>
-        <div class="enrollment-form-row">
+
+        <!-- Mappa stilizzata (decorativa) + elenco accessibile delle scuole -->
+        <div class="sm">
+          <div class="sm-map" style="aspect-ratio:1000/1021" aria-hidden="true">
+            <svg viewBox="0 0 1000 1021" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg">
+              <g class="sm-neigh">
+                <path d="M679,945 L701,991 L699,1019 L695,1035 L686,1049 L649,1054 L631,1066 L634,1090 L615,1101 L606,1086 L571,1084 L530,1090 L515,1073 L507,1031 L502,1028 L475,1024 L468,1054 L445,996 L460,997 L473,991 L519,932 L552,853 L565,849 L566,823 L559,801 L591,780 L606,779 L665,918 L678,947Z"/>
+                <path d="M1128,259 L1127,305 L1146,349 L1165,440 L1170,475 L1170,492 L1131,499 L1098,520 L1013,550 L966,577 L954,609 L950,639 L927,637 L907,598 L900,557 L846,493 L839,427 L841,411 L867,353 L889,330 L940,250 L1056,155 L1070,148 L1100,156 L1125,228Z"/>
+                <path d="M651,120 L602,123 L582,112 L537,74 L579,-38 L635,-124 L678,-162 L699,-175 L722,-137 L746,-37 L672,43 L647,107Z"/>
+                <path d="M-68,1296 L-57,1288 L-54,1273 L-51,1198 L-52,1178 L-73,1121 L-82,1038 L-81,1004 L-55,978 L-37,965 L-30,962 L-19,965 L-11,963 L9,951 L25,934 L52,938 L65,975 L82,994 L113,1018 L116,1018 L109,1041 L76,1091 L68,1120 L67,1144 L115,1155 L132,1177 L116,1245 L99,1272 L63,1354 L76,1388 L67,1425 L29,1413 L11,1438 L-7,1431 L-31,1398Z"/>
+                <path d="M-45,240 L-23,269 L-26,295 L8,340 L40,366 L20,392 L-30,386 L-55,482 L-76,477 L-161,443 L-178,431 L-169,385 L-204,363 L-245,357 L-246,309 L-263,279 L-266,266 L-227,201 L-178,230 L-143,234 L-130,220 L-75,206Z"/>
+                <path d="M-30,962 L-24,953 L-16,911 L-16,852 L-39,820 L-41,807 L-30,767 L-4,710 L11,661 L21,659 L115,606 L102,693 L100,729 L110,782 L150,811 L163,817 L52,938 L25,934 L9,951 L-11,963 L-19,965Z"/>
+                <path d="M634,1090 L631,1066 L649,1054 L686,1049 L695,1035 L699,1019 L701,991 L679,945 L735,878 L770,844 L813,860 L849,881 L948,967 L985,946 L1014,923 L1021,905 L1040,879 L1056,898 L1080,917 L1119,962 L1128,976 L1209,1018 L1161,1096 L1123,1071 L1100,1100 L1048,1182 L1051,1210 L1024,1294 L984,1293 L986,1246 L957,1221 L851,1187 L837,1180 L799,1178 L727,1192 L684,1162 L649,1119Z"/>
+                <path d="M308,209 L254,230 L243,265 L226,303 L192,336 L150,361 L142,357 L181,302 L185,240 L171,193 L166,191 L161,180 L160,125 L214,77 L235,48 L238,29 L285,37 L359,66 L341,97 L338,124 L320,194Z"/>
+                <path d="M487,104 L482,146 L462,195 L442,231 L429,233 L430,222 L369,208 L308,209 L320,194 L338,124 L341,97 L359,66 L381,46 L379,29 L385,14 L394,-2 L410,-16 L452,-2 L488,37 L493,51Z"/>
+                <path d="M699,-175 L678,-162 L635,-124 L579,-38 L537,74 L487,104 L493,51 L490,40 L454,-1 L432,-10 L410,-16 L394,-2 L380,27 L381,46 L359,66 L285,37 L253,30 L237,30 L224,-70 L214,-113 L216,-179 L220,-180 L232,-173 L278,-159 L291,-158 L356,-163 L384,-169 L441,-192 L456,-202 L483,-245 L505,-294 L525,-305 L547,-306 L573,-272 L626,-227 L673,-220 L679,-202Z"/>
+                <path d="M163,817 L203,825 L273,854 L327,860 L341,866 L344,892 L332,937 L326,975 L338,1009 L318,1055 L310,1065 L268,1064 L209,1070 L164,1047 L138,1027 L113,1018 L82,994 L65,975 L52,938Z"/>
+                <path d="M142,357 L105,403 L20,392 L40,366 L8,340 L-26,295 L-23,269 L-45,240 L-24,222 L-28,181 L-49,121 L-21,84 L-14,22 L-25,17 L-22,-49 L30,-158 L40,-153 L55,-196 L51,-205 L66,-251 L110,-277 L116,-252 L108,-232 L110,-220 L113,-216 L124,-210 L133,-213 L160,-232 L176,-247 L220,-180 L214,-176 L214,-113 L224,-70 L237,30 L235,48 L214,77 L160,125 L161,180 L166,191 L171,193 L185,240 L181,302Z"/>
+                <path d="M1070,148 L1056,155 L940,250 L889,330 L879,340 L876,341 L854,319 L812,296 L789,292 L752,272 L702,217 L705,177 L648,115 L650,96 L666,55 L675,39 L746,-37 L722,-137 L679,-202 L749,-202 L782,-181 L811,-168 L855,-194 L878,-155 L921,-65 L997,-23 L1046,-4 L1095,-6 L1099,-10 L1106,15 L1087,105Z"/>
+                <path d="M407,1203 L386,1199 L321,1202 L194,1259 L181,1261 L146,1258 L116,1245 L132,1177 L115,1155 L67,1144 L68,1120 L76,1091 L109,1041 L116,1018 L138,1027 L164,1047 L209,1070 L268,1064 L310,1065 L326,1037 L362,1031 L409,991 L445,996 L468,1054 L481,1053 L446,1155Z"/>
+                <path d="M927,637 L950,639 L954,609 L966,577 L1013,550 L1098,520 L1131,499 L1140,497 L1170,492 L1173,517 L1166,622 L1169,691 L1176,717 L1184,732 L1108,823 L1056,898 L1040,879 L1021,905 L1014,923 L985,946 L948,967 L849,881 L813,860 L881,816 L902,791 L889,771 L910,667 L922,671 L927,652Z"/>
+                <path d="M-45,240 L-75,206 L-130,220 L-143,234 L-178,230 L-227,201 L-210,166 L-190,142 L-178,139 L-170,119 L-183,99 L-260,36 L-255,13 L-273,-4 L-271,-33 L-262,-80 L-268,-105 L-172,-101 L-163,-95 L-144,-92 L-127,-93 L-123,-100 L-98,-104 L-56,-106 L2,-103 L-22,-49 L-25,17 L-14,22 L-21,84 L-49,121 L-28,181 L-24,222Z"/>
+                <path d="M105,403 L88,428 L73,466 L159,505 L190,490 L216,463 L227,447 L243,464 L169,579 L142,596 L115,606 L21,659 L30,609 L16,588 L-113,549 L-110,464 L-55,482 L-30,386Z"/>
+                <path d="M559,801 L566,823 L565,849 L552,853 L519,932 L473,991 L454,998 L409,991 L362,1031 L326,1037 L338,1009 L326,975 L336,925 L347,926 L387,911 L402,902 L411,890 L447,776 L492,762 L539,783Z"/>
+                <path d="M-41,807 L-50,833 L-81,895 L-96,906 L-114,905 L-145,915 L-164,964 L-190,1010 L-199,980 L-220,941 L-227,934 L-228,924 L-202,901 L-174,910 L-162,866 L-211,824 L-237,806 L-259,796 L-265,788 L-263,769 L-257,753 L-217,696 L-182,627 L-164,542 L-114,549 L16,588 L30,609 L21,659 L11,661 L-4,710 L-30,767Z"/>
+              </g>
+              <path class="sm-city" d="M679,945 L678,947 L665,918 L606,779 L591,780 L572,790 L559,801 L539,783 L492,762 L447,776 L436,807 L418,874 L411,890 L402,902 L387,911 L347,926 L336,925 L344,892 L341,866 L327,860 L273,854 L203,825 L163,817 L150,811 L110,782 L100,729 L102,693 L115,606 L142,596 L169,579 L243,464 L227,447 L216,463 L190,490 L159,505 L73,466 L73,464 L88,428 L98,411 L142,357 L150,361 L192,336 L226,303 L243,265 L254,230 L308,209 L369,208 L430,222 L429,233 L442,231 L462,195 L482,146 L485,131 L487,104 L537,74 L582,112 L602,123 L651,120 L705,177 L702,217 L752,272 L766,282 L789,292 L812,296 L854,319 L876,341 L867,353 L842,407 L839,427 L842,468 L846,493 L900,557 L907,598 L927,637 L927,652 L924,666 L922,671 L910,667 L907,680 L889,774 L902,791 L893,803 L881,816 L813,860 L797,855 L770,844 L735,878Z"/>
+              <circle class="sm-center" cx="482" cy="473" r="9"/>
+            </svg>
+            <span class="sm-pin sm-blue sm-l" data-s="torricella" style="left:32.4%;top:38.9%"><i></i><b>Torricella</b></span>
+            <span class="sm-pin sm-pink sm-l" data-s="casazza" style="left:52.6%;top:17.0%"><i></i><b>Casazza</b></span>
+            <span class="sm-pin sm-teal sm-l" data-s="melzi" style="left:42.3%;top:30.5%"><i></i><b>Melzi</b></span>
+            <span class="sm-pin sm-purple sm-r" data-s="titospri" style="left:46.8%;top:41.5%"><i></i><b>Tito Speri</b></span>
+            <span class="sm-pin sm-blue sm-r" data-s="quasimodo" style="left:70.5%;top:39.2%"><i></i><b>Quasimodo</b></span>
+            <span class="sm-pin sm-sun sm-r" data-s="latua" style="left:45.1%;top:50.9%"><i>?</i><b>La tua</b></span>
+          </div>
+          <ul class="sm-list">
+            <li class="sm-row sm-blue" data-s="torricella"><span class="sm-dot" aria-hidden="true"></span><span class="scuola-name">Torricella</span><span class="scuola-status" role="img" aria-label="Corso attivo">✅</span></li>
+            <li class="sm-row sm-pink" data-s="casazza"><span class="sm-dot" aria-hidden="true"></span><span class="scuola-name">Casazza</span><span class="scuola-status" role="img" aria-label="Corso attivo">✅</span></li>
+            <li class="sm-row sm-teal" data-s="melzi"><span class="sm-dot" aria-hidden="true"></span><span class="scuola-name">Melzi</span><span class="scuola-status" role="img" aria-label="Corso attivo">✅</span></li>
+            <li class="sm-row sm-purple" data-s="titospri"><span class="sm-dot" aria-hidden="true"></span><span class="scuola-name">Tito Speri</span><span class="scuola-status" role="img" aria-label="Corso attivo">✅</span></li>
+            <li class="sm-row sm-blue" data-s="quasimodo"><span class="sm-dot" aria-hidden="true"></span><span class="scuola-name">Quasimodo</span><span class="scuola-status" role="img" aria-label="Corso attivo">✅</span></li>
+            <li class="sm-row sm-sun" data-s="latua"><span class="sm-dot" aria-hidden="true"></span><span class="scuola-name">La tua</span><span class="scuola-status scuola-status-soon">In partenza</span></li>
+          </ul>
+        </div>
+
+        <div class="scuole-cta">
+          <p>Vuoi attivare un laboratorio nella scuola di tuo figlio? Il comitato genitori può contattarci direttamente.</p>
+          <a href="mailto:info@bitcode.it?subject=Collaborazione%20scuola" class="btn btn-outline">Scrivici per la tua scuola</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== RECENSIONI ==================== -->
+    <section id="recensioni" class="section section-alt" aria-labelledby="recensioni-title">
+      <div class="container">
+        <div class="section-intro">
+          <p class="eyebrow">Dicono di noi</p>
+          <h2 id="recensioni-title">Le famiglie che ci hanno già provato.</h2>
+        </div>
+
+        <div class="reviews">
+          <blockquote class="review">
+            <p>"Mio figlio si è trovato molto bene e infatti ha voluto tornare per altri corsi."</p>
+            <footer>Enrico B. <span>· Brescia</span></footer>
+          </blockquote>
+          <blockquote class="review">
+            <p>"Mia figlia ha frequentato una settimana di Robogrest questa estate. È stata un'esperienza fantastica! Ci andava ogni giorno con grande entusiasmo e ha imparato tante cose, penso di ripetere l'esperienza anche l'anno prossimo."</p>
+            <footer>Silvana P. <span>· Brescia</span></footer>
+          </blockquote>
+          <blockquote class="review">
+            <p>"Ha apprezzato molto le attività pratiche e il modo coinvolgente con cui sono state proposte. È stata per lui un'esperienza davvero divertente e stimolante. Un corso sicuramente consigliato, ben organizzato e adatto ai bambini curiosi e appassionati di tecnologia!"</p>
+            <footer>Loretta P. <span>· Brescia</span></footer>
+          </blockquote>
+        </div>
+
+        <div class="reviews-link">
+          <a href="https://maps.app.goo.gl/wsnW4U137ytZDQqL8" class="link-arrow" target="_blank" rel="noopener">Leggi tutte le recensioni su Google →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== FAQ (native <details>, nessuna JS richiesta) ==================== -->
+    <section id="faq" class="section" aria-labelledby="faq-title">
+      <div class="container container-narrow">
+        <div class="section-intro section-intro-left">
+          <p class="eyebrow">Domande frequenti</p>
+          <h2 id="faq-title">Le cose che i genitori ci chiedono più spesso.</h2>
+        </div>
+
+        <div class="faq">
+          <details>
+            <summary>Da che età si può partecipare?</summary>
+            <p>Dagli 8 ai 16 anni, con percorsi divisi per fascia d'età. Il campo estivo ROBOGREST è aperto dai 7 anni.</p>
+          </details>
+          <details>
+            <summary>Dove si svolgono i laboratori?</summary>
+            <p>A Brescia, in Piazzetta SS. Francesco e Chiara 1 (Centro Aperto Sandro Marelli), e a Cellatica in Via Industriale Traversa Prima 15.</p>
+          </details>
+          <details>
+            <summary>I kit sono inclusi?</summary>
+            <p>Sì, tutti i kit — LEGO Spike Prime, Arduino, micro:bit — sono forniti da noi. Serve solo portare un tablet o un computer.</p>
+          </details>
+          <details>
+            <summary>Quanti ragazzi ci sono per gruppo?</summary>
+            <p>Massimo 8 ragazzi per gruppo. È il numero che ci permette di seguire ognuno senza che nessuno resti indietro o si annoi.</p>
+          </details>
+          <details>
+            <summary>Si può provare prima di iscriversi?</summary>
+            <p>Sì. La prima lezione è di prova e gratuita. Se dopo non convince, non c'è nessun impegno.</p>
+          </details>
+          <details>
+            <summary>Organizzate feste di compleanno a tema robotica?</summary>
+            <p>Sì, feste di 2 ore per bambini dagli 8 anni, nella nostra sede o a casa vostra. Kit inclusi, fino a 10 bambini. Scrivici su WhatsApp con data, età e numero di partecipanti.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTATTI ==================== -->
+    <section id="contatti" class="section section-dark" aria-labelledby="contatti-title">
+      <div class="container">
+        <div class="contatti-grid">
+          <div class="contatti-intro">
+            <p class="eyebrow eyebrow-light">Contatti</p>
+            <h2 id="contatti-title">Parliamone. Anche solo per capire se fa per tuo figlio.</h2>
+            <p>Scrivici su WhatsApp, chiamaci, o vieni a trovarci in laboratorio. Ti rispondiamo entro 24 ore, di solito molto prima.</p>
+            <div class="contatti-actions">
+              <a href="#contatti" class="btn btn-primary js-open-modal">Compila il modulo di iscrizione</a>
+              <a href="https://wa.me/393703069215" class="btn btn-ghost-light" target="_blank" rel="noopener">Scrivi su WhatsApp</a>
+              <a href="mailto:info@bitcode.it" class="btn btn-ghost-light">info@bitcode.it</a>
+            </div>
+          </div>
+
+          <div class="contatti-info">
+            <div class="info-item"><span class="info-label">Telefono</span><a href="tel:+393703069215" class="info-value">+39 370 306 9215</a></div>
+            <div class="info-item"><span class="info-label">Email</span><a href="mailto:info@bitcode.it" class="info-value">info@bitcode.it</a></div>
+            <div class="info-item"><span class="info-label">Sede Brescia</span><span class="info-value">Piazzetta SS. Francesco e Chiara 1</span></div>
+            <div class="info-item"><span class="info-label">Sede Cellatica</span><span class="info-value">Via Industriale, Traversa Prima 15</span></div>
+            <div class="info-item"><span class="info-label">Instagram</span><a href="https://www.instagram.com/bitcode.it/" class="info-value" target="_blank" rel="noopener">@bitcode_laboratori</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="images/logo2.webp" alt="" width="44" height="44" class="brand-logo">
+        <span class="brand-name"><b>bit</b>code.it</span>
+      </div>
+      <p class="footer-legal">P.IVA 04701410989 · © 2026 bitcode.it · sito senza cookie · <a href="/privacy.html">Privacy Policy</a></p>
+    </div>
+  </footer>
+
+  <!-- ==================== MODALE ISCRIZIONE ====================
+       NB: gli attributi hidden e gli style="display:none" sono gestiti da script.js: non rimuoverli.
+  -->
+  <div id="enrollmentModal" class="enrollment-modal" role="dialog" aria-modal="true" aria-labelledby="enrollmentModalTitle" aria-hidden="true">
+    <div class="enrollment-modal-overlay"></div>
+    <div class="enrollment-modal-content">
+      <button class="enrollment-modal-close" id="closeEnrollmentModal" type="button" aria-label="Chiudi">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+
+      <div class="enrollment-modal-header">
+        <p class="eyebrow">Iscrizione</p>
+        <h2 id="enrollmentModalTitle">Prenota il tuo posto</h2>
+        <p>Scegli il corso preferito, ti richiamiamo entro 24 ore</p>
+      </div>
+
+      <!-- Messaggio di errore (mostrato via JS) -->
+      <div id="enrollmentErrorMessage" class="enrollment-message error-message" role="alert" style="display:none;">
+        <strong>Errore</strong>
+        <p id="enrollmentErrorText">Si è verificato un errore durante l'invio. Per favore, riprova o contattaci direttamente via WhatsApp.</p>
+      </div>
+
+      <form id="enrollmentForm" class="enrollment-form" action="https://api.web3forms.com/submit" method="POST">
+        <!-- Configurazione Web3Forms + honeypot antispam -->
+        <input type="hidden" name="access_key" value="14f89024-840b-4c4d-969a-4248a3a4ce21">
+        <input type="hidden" name="subject" value="Nuova Iscrizione BITCODE!">
+        <input type="hidden" name="from_name" value="BITCODE">
+        <input type="checkbox" name="botcheck" style="display:none;" tabindex="-1" autocomplete="off">
+
+        <!-- Sezione: studente -->
+        <div class="enrollment-form-section">
+          <div class="enrollment-form-section-title">Chi frequenta il laboratorio?</div>
           <div class="enrollment-form-group">
-            <label for="studentAge">Età *</label>
-            <select id="studentAge" name="Eta_Studente" required>
-              <option value="">Seleziona età</option>
-              <option value="7">7 anni</option><option value="8">8 anni</option><option value="9">9 anni</option>
-              <option value="10">10 anni</option><option value="11">11 anni</option><option value="12">12 anni</option>
-              <option value="13">13 anni</option><option value="14">14 anni</option><option value="15">15 anni</option>
-              <option value="16">16 anni</option>
+            <label for="studentName">Nome e Cognome *</label>
+            <input type="text" id="studentName" name="Nome_Studente" autocomplete="off" placeholder="Es. Marco Rossi" maxlength="120" required>
+          </div>
+          <div class="enrollment-form-row">
+            <div class="enrollment-form-group">
+              <label for="studentAge">Età *</label>
+              <select id="studentAge" name="Eta_Studente" required>
+                <option value="">Seleziona età</option>
+                <option value="7">7 anni</option>
+                <option value="8">8 anni</option>
+                <option value="9">9 anni</option>
+                <option value="10">10 anni</option>
+                <option value="11">11 anni</option>
+                <option value="12">12 anni</option>
+                <option value="13">13 anni</option>
+                <option value="14">14 anni</option>
+                <option value="15">15 anni</option>
+                <option value="16">16 anni</option>
+              </select>
+            </div>
+            <div class="enrollment-form-group">
+              <label for="schoolName">Scuola</label>
+              <input type="text" id="schoolName" name="Scuola" placeholder="Es. IC Dante Alighieri" maxlength="200">
+            </div>
+          </div>
+        </div>
+
+        <!-- Sezione: genitore -->
+        <div class="enrollment-form-section">
+          <div class="enrollment-form-section-title">Dati del genitore</div>
+          <div class="enrollment-form-group">
+            <label for="parentEmail">Email del genitore *</label>
+            <input type="email" id="parentEmail" name="email" autocomplete="email" inputmode="email" placeholder="email@esempio.com" maxlength="200" required>
+            <input type="hidden" name="Email_Genitore_Copia" id="parentEmailCopy">
+          </div>
+          <div class="enrollment-form-row">
+            <div class="enrollment-form-group">
+              <label for="parentName">Nome genitore</label>
+              <input type="text" id="parentName" name="Nome_Genitore" autocomplete="name" placeholder="Es. Anna Rossi" maxlength="120">
+            </div>
+            <div class="enrollment-form-group">
+              <label for="parentPhone">Telefono genitore</label>
+              <input type="tel" id="parentPhone" name="Telefono_Genitore" autocomplete="tel" inputmode="tel" placeholder="+39 335 1234567" maxlength="40">
+            </div>
+          </div>
+        </div>
+
+        <!-- Sezione: sede -->
+        <div class="enrollment-form-section" role="group" aria-labelledby="sedeTitle">
+          <div class="enrollment-form-section-title" id="sedeTitle">Sede *</div>
+          <div class="sede-grid">
+            <label class="week-option"><input type="radio" name="Sede" value="Brescia" required><span>Brescia<small>Piazzetta SS. Francesco e Chiara 1</small></span></label>
+            <label class="week-option"><input type="radio" name="Sede" value="Cellatica" required><span>Cellatica<small>Via Industriale, Traversa Prima 15</small></span></label>
+          </div>
+          <p class="enrollment-form-hint" id="sedeHint" hidden>A Cellatica è disponibile solo Spike Prime Lab.</p>
+        </div>
+
+        <!-- Sezione: corso -->
+        <div class="enrollment-form-section">
+          <div class="enrollment-form-section-title">Seleziona il corso *</div>
+          <div class="enrollment-form-group">
+            <label for="corsoSelect">Corso *</label>
+            <!-- NB: il value "ROBOGREST 2026" è mantenuto per compatibilità con script.js (toggle settimane) -->
+            <select id="corsoSelect" name="Corso_Scelto" required>
+              <option value="">-- Scegli un corso --</option>
+              <option value="Spike Prime Lab">Spike Prime Lab (8-13 anni)</option>
+              <option value="Arduino Base">Arduino Base (12-16 anni)</option>
+              <option value="Micro:bit Lab">Micro:bit Lab (8-13 anni)</option>
+              <option value="Open Roberta Lab">Open Roberta Lab (8-13 anni)</option>
+              <option value="ROBOGREST 2026">ROBOGREST 2027 · campo estivo (7-13 anni)</option>
+            </select>
+          </div>
+          <input type="hidden" name="Corso_Scelto_Copia" id="corsoSceltoInput">
+        </div>
+
+        <!-- Sezione: settimane ROBOGREST (mostrata via JS solo per il campo estivo) -->
+        <div class="enrollment-form-section" id="robogrest-week-section" role="group" aria-labelledby="weeksTitle" style="display:none;">
+          <div class="enrollment-form-section-title" id="weeksTitle">Scegli le settimane *</div>
+          <p class="enrollment-form-hint">Seleziona una o più settimane (lun–ven, ore 9:00–17:00)</p>
+          <div class="robogrest-weeks-grid">
+            <label class="week-option"><input type="checkbox" name="Settimane_Robogrest[]" value="8-11 giugno"><span>8-11 giu<small>mar – ven</small></span></label>
+            <label class="week-option"><input type="checkbox" name="Settimane_Robogrest[]" value="14-18 giugno"><span>14-18 giu<small>lun – ven</small></span></label>
+            <label class="week-option"><input type="checkbox" name="Settimane_Robogrest[]" value="21-25 giugno"><span>21-25 giu<small>lun – ven</small></span></label>
+            <label class="week-option"><input type="checkbox" name="Settimane_Robogrest[]" value="28 giugno - 2 luglio"><span>28 giu – 2 lug<small>lun – ven</small></span></label>
+            <label class="week-option"><input type="checkbox" name="Settimane_Robogrest[]" value="5-9 luglio"><span>5-9 lug<small>lun – ven</small></span></label>
+            <label class="week-option"><input type="checkbox" name="Settimane_Robogrest[]" value="12-16 luglio"><span>12-16 lug<small>lun – ven</small></span></label>
+            <label class="week-option"><input type="checkbox" name="Settimane_Robogrest[]" value="19-23 luglio"><span>19-23 lug<small>lun – ven</small></span></label>
+            <label class="week-option"><input type="checkbox" name="Settimane_Robogrest[]" value="26-30 luglio"><span>26-30 lug<small>lun – ven</small></span></label>
+          </div>
+        </div>
+
+        <!-- Sezione: informazioni aggiuntive -->
+        <div class="enrollment-form-section">
+          <div class="enrollment-form-section-title">Informazioni aggiuntive</div>
+          <div class="enrollment-form-group">
+            <label for="referral">Come hai saputo del corso?</label>
+            <select id="referral" name="Come_hai_saputo_del_corso">
+              <option value="Passaparola">Passaparola</option>
+              <option value="Volantino">Volantino</option>
+              <option value="Social Media">Social Media</option>
+              <option value="Scuola">Scuola</option>
+              <option value="Ricerca online">Ricerca online</option>
+              <option value="Altro">Altro</option>
             </select>
           </div>
           <div class="enrollment-form-group">
-            <label for="schoolName">Scuola</label>
-            <input type="text" id="schoolName" name="Scuola" placeholder="Es. IC Dante Alighieri" maxlength="200">
+            <label for="notes">Note</label>
+            <textarea id="notes" name="Note_Aggiuntive" placeholder="Scrivi qui eventuali informazioni utili" maxlength="2000"></textarea>
           </div>
         </div>
-      </div>
 
-      <div class="enrollment-form-section">
-        <div class="enrollment-form-section-title">Dati del genitore</div>
-        <div class="enrollment-form-group">
-          <label for="parentEmail">Email del genitore *</label>
-          <input type="email" id="parentEmail" name="email" autocomplete="email" inputmode="email" placeholder="email@esempio.com" maxlength="200" required>
-          <input type="hidden" name="Email_Genitore_Copia" id="parentEmailCopy">
+        <!-- Consenso privacy + submit -->
+        <div class="enrollment-form-checkbox">
+          <input type="checkbox" id="privacy" name="Privacy_Accettata" value="Sì" required>
+          <label for="privacy">Accetto l'<a href="/privacy.html" target="_blank" rel="noopener">informativa privacy</a></label>
         </div>
-        <div class="enrollment-form-row">
-          <div class="enrollment-form-group">
-            <label for="parentName">Nome genitore</label>
-            <input type="text" id="parentName" name="Nome_Genitore" autocomplete="name" placeholder="Es. Anna Rossi" maxlength="120">
-          </div>
-          <div class="enrollment-form-group">
-            <label for="parentPhone">Telefono genitore</label>
-            <input type="tel" id="parentPhone" name="Telefono_Genitore" autocomplete="tel" inputmode="tel" placeholder="+39 335 1234567" maxlength="40">
-          </div>
-        </div>
-      </div>
 
-      <div class="enrollment-form-section" role="group" aria-labelledby="sedeTitle">
-        <div class="enrollment-form-section-title" id="sedeTitle">Sede *</div>
-        <div class="sede-grid">
-          <label class="week-option"><input type="radio" name="Sede" value="Brescia" required><span>Brescia<small>Piazzetta SS. Francesco e Chiara 1</small></span></label>
-          <label class="week-option"><input type="radio" name="Sede" value="Cellatica" required><span>Cellatica<small>Via Industriale, Traversa Prima 15</small></span></label>
-        </div>
-        <p class="enrollment-form-hint" id="sedeHint" hidden>A Cellatica è disponibile solo Spike Prime Lab.</p>
-      </div>
+        <button type="submit" class="enrollment-submit-btn btn btn-primary" id="submitBtn">
+          <span id="enrollmentSubmitText">Invia iscrizione</span>
+        </button>
+      </form>
 
-      <div class="enrollment-form-section">
-        <div class="enrollment-form-section-title">Seleziona il corso *</div>
-        <div class="enrollment-form-group">
-          <label for="corsoSelect">Corso *</label>
-          <select id="corsoSelect" name="Corso_Scelto" required>
-            <option value="">-- Scegli un corso --</option>
-            <option value="Spike Prime Lab">Spike Prime Lab (8-13 anni)</option>
-            <option value="Arduino Base">Arduino Base (12-16 anni)</option>
-            <option value="Micro:bit Lab">Micro:bit Lab (8-13 anni)</option>
-            <option value="Open Roberta Lab">Open Roberta Lab (8-13 anni)</option>
-            <option value="ROBOGREST 2026">ROBOGREST 2027 · campo estivo (7-13 anni)</option>
-          </select>
-        </div>
-        <input type="hidden" name="Corso_Scelto_Copia" id="corsoSceltoInput">
-      </div>
-
-      <div class="enrollment-form-section" id="robogrest-week-section" role="group" aria-labelledby="weeksTitle" style="display:none;">
-        <div class="enrollment-form-section-title" id="weeksTitle">Scegli le settimane *</div>
-        <p class="enrollment-form-hint">Seleziona una o più settimane (lun–ven, ore 9:00–17:00)</p>
-        <div class="robogrest-weeks-grid">
-  <label class="week-option"><input type="checkbox" name="Settimane_Robogrest[]" value="8-11 giugno"><span>8-11 giu<small>mar – ven</small></span></label>
-  <label class="week-option"><input type="checkbox" name="Settimane_Robogrest[]" value="14-18 giugno"><span>14-18 giu<small>lun – ven</small></span></label>
-  <label class="week-option"><input type="checkbox" name="Settimane_Robogrest[]" value="21-25 giugno"><span>21-25 giu<small>lun – ven</small></span></label>
-  <label class="week-option"><input type="checkbox" name="Settimane_Robogrest[]" value="28 giugno - 2 luglio"><span>28 giu – 2 lug<small>lun – ven</small></span></label>
-  <label class="week-option"><input type="checkbox" name="Settimane_Robogrest[]" value="5-9 luglio"><span>5-9 lug<small>lun – ven</small></span></label>
-  <label class="week-option"><input type="checkbox" name="Settimane_Robogrest[]" value="12-16 luglio"><span>12-16 lug<small>lun – ven</small></span></label>
-  <label class="week-option"><input type="checkbox" name="Settimane_Robogrest[]" value="19-23 luglio"><span>19-23 lug<small>lun – ven</small></span></label>
-  <label class="week-option"><input type="checkbox" name="Settimane_Robogrest[]" value="26-30 luglio"><span>26-30 lug<small>lun – ven</small></span></label>
-</div>
-      </div>
-
-      <div class="enrollment-form-section">
-        <div class="enrollment-form-section-title">Informazioni aggiuntive</div>
-        <div class="enrollment-form-group">
-          <label for="referral">Come hai saputo del corso?</label>
-          <select id="referral" name="Come_hai_saputo_del_corso">
-            <option value="Passaparola">Passaparola</option><option value="Volantino">Volantino</option>
-            <option value="Social Media">Social Media</option><option value="Scuola">Scuola</option>
-            <option value="Ricerca online">Ricerca online</option><option value="Altro">Altro</option>
-          </select>
-        </div>
-        <div class="enrollment-form-group">
-          <label for="notes">Note</label>
-          <textarea id="notes" name="Note_Aggiuntive" placeholder="Scrivi qui eventuali informazioni utili" maxlength="2000"></textarea>
-        </div>
-      </div>
-
-      <div class="enrollment-form-checkbox">
-        <input type="checkbox" id="privacy" name="Privacy_Accettata" value="Sì" required>
-        <label for="privacy">Accetto l'<a href="/privacy.html" target="_blank" rel="noopener">informativa privacy</a></label>
-      </div>
-
-      <button type="submit" class="enrollment-submit-btn btn btn-primary" id="submitBtn">
-        <span id="enrollmentSubmitText">Invia iscrizione</span>
-      </button>
-    </form>
-
-    <div class="enrollment-info-box">Domande? Contattaci: <a href="tel:+393703069215">+39 370 306 9215</a></div>
+      <div class="enrollment-info-box">Domande? Contattaci: <a href="tel:+393703069215">+39 370 306 9215</a></div>
+    </div>
   </div>
-</div>
 
-<!-- OVERLAY SUCCESSO -->
-<div id="enrollmentSuccessMessage" role="dialog" aria-modal="true" aria-labelledby="enrollmentSuccessTitle" aria-hidden="true" style="display:none;">
-  <div class="enrollment-success-card">
-    <span class="enrollment-success-icon" aria-hidden="true">🎉</span>
-    <strong id="enrollmentSuccessTitle">Iscrizione confermata!</strong>
-    <p id="enrollmentSuccessText">Per ulteriori dettagli chiamaci o scrivici una mail.</p>
-    <button class="enrollment-success-close btn btn-primary" id="enrollmentSuccessClose" type="button">Perfetto, grazie!</button>
+  <!-- ==================== OVERLAY CONFERMA (mostrato via JS) ==================== -->
+  <div id="enrollmentSuccessMessage" role="dialog" aria-modal="true" aria-labelledby="enrollmentSuccessTitle" aria-hidden="true" style="display:none;">
+    <div class="enrollment-success-card">
+      <span class="enrollment-success-icon" aria-hidden="true">🎉</span>
+      <strong id="enrollmentSuccessTitle">Iscrizione confermata!</strong>
+      <p id="enrollmentSuccessText">Per ulteriori dettagli chiamaci o scrivici una mail.</p>
+      <button class="enrollment-success-close btn btn-primary" id="enrollmentSuccessClose" type="button">Perfetto, grazie!</button>
+    </div>
   </div>
-</div>
 
-<script src="script.js" defer></script>
 </body>
 </html>
