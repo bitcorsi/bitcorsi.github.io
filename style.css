@@ -363,7 +363,7 @@ h3 {
 
 .brand-name b {
   font-weight: inherit;
-  color: #17151F;
+  color: var(--ink);
 }
 
 /* Navigazione desktop */
